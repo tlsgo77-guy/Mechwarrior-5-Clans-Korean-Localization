@@ -1,26 +1,26 @@
-{"en": "MechWarrior", "from": ["메크 워리어", "맥워리어", "멕워리어", "멕 워리어"], "to": "메크워리어", "why": "다수 표기(98:54)와 용어집"}
+{"en": "MechWarrior", "from": ["메크 워리어", "맥워리어", "메크워리어", "멕 워리어"], "to": "멕워리어", "why": "MW5 번역과 맞춤 (MW5 405행)"}
 {"en": "BattleMech|Mech", "from": ["배틀 메크", "배틀멕", "배틀 멕"], "to": "배틀메크", "why": "다수 표기(149:13)"}
-{"en": "Star League", "from": ["성간연맹", "성간 연대", "스타 리그"], "to": "성간 연맹", "why": "다수 표기(154:8)"}
-{"en": "Inner Sphere", "from": ["이너스피어"], "to": "이너 스피어", "why": "다수 표기(168:7)"}
+{"en": "Star League", "from": ["성간연맹", "성간 연맹", "성간연대", "스타 리그"], "to": "성간 연대", "why": "MW5 번역과 맞춤 (MW5 245행)"}
+{"en": "Inner Sphere", "from": ["이너 스피어"], "to": "이너스피어", "why": "MW5 번역과 맞춤 (MW5 448행)"}
 {"en": "free ?b(orn|irth)", "from": ["자유태생"], "to": "자유 태생", "why": "다수 표기(195:4)"}
 {"en": "Elemental", "from": ["엘레멘탈"], "to": "엘리멘탈", "why": "다수 표기(169:3)"}
 {"en": "Com ?Guard", "from": ["컴 가드"], "to": "컴가드", "why": "다수 표기(207:8)"}
-{"en": "DropShip", "from": ["드롭십", "드랍쉽", "수송선", "강하선"], "to": "드롭쉽", "why": "다수 표기(216:7)"}
+{"en": "DropShip", "from": ["드롭십", "드랍쉽", "드롭쉽", "수송선", "강하선"], "to": "강습상륙함", "why": "MW5 번역과 맞춤 (MW5 287행)"}
 {"en": "WarShip", "from": ["군함"], "to": "전함", "why": "다수 표기(30:2)와 용어집"}
-{"en": "Jump ?Jet", "from": ["점프젯", "점프 제트"], "to": "점프 젯", "why": "다수 표기(38:7)"}
+{"en": "Jump ?Jet", "from": ["점프 젯", "점프 제트"], "to": "점프젯", "why": "MW5 번역과 맞춤 (MW5 64행)"}
 {"en": "Auto ?cannon", "from": ["오토 캐논"], "to": "오토캐논", "why": "다수 표기(64:26)"}
 {"en": "Star ?mate", "from": ["스타메이트"], "to": "스타 메이트", "why": "다수 표기(29:14)"}
 {"en": "Star Commander", "from": ["스타커맨더"], "to": "스타 커맨더", "why": "다수 표기(454:3)"}
 {"en": "Dragoon", "from": ["용기병단"], "to": "용기병대", "why": "다수 표기(83:5)"}
-{"en": "cockpit", "from": ["조종석"], "to": "콕핏", "why": "다수 표기(56:17)"}
-{"en": "turret", "from": ["포탑"], "to": "터렛", "why": "다수 표기(132:18)"}
+{"en": "cockpit", "from": ["콕핏"], "to": "조종석", "why": "MW5 번역과 맞춤 (MW5 106행)"}
+{"en": "turret", "from": ["터렛"], "to": "포탑", "why": "MW5 번역과 맞춤 (MW5 82행)"}
 {"en": "torso", "from": ["동체"], "to": "몸통", "why": "다수 표기(602:8)"}
 {"en": "mission", "from": ["미션"], "to": "임무", "why": "다수 표기(178:18)"}
 {"en": "LAW\\b|Luthien Armor", "from": ["루시엔 장갑 공장", "루시엔 장갑 공방", "루시엔 아머 워크스", "루시엔 공업사"], "to": "루시엔 장갑 공업", "why": "Luthien Armor Works 는 회사 이름, 표기를 하나로"}
 {"en": "Ebon Jaguar", "from": ["에본 재규어"], "to": "에번 재규어", "why": "다수 표기(15:1)"}
-{"en": "Amphigean", "from": ["앰피지언"], "to": "앰피지안", "why": "다수 표기(41:2)"}
+{"en": "Amphigean", "from": ["앰피지언", "앰피지안", "암피지안"], "to": "암피지언", "why": "MW5 번역과 맞춤 (MW5 15행)"}
 {"en": "Federated Sun", "from": ["태양연방", "태양연맹", "태양 연방", "연방 태양"], "to": "항성 합중국", "why": "다수 표기(14:8)"}
-{"en": "isorla", "from": ["이솔라"], "to": "아이솔라", "why": "다수 표기(3:1)"}
+{"en": "isorla", "from": ["아이솔라"], "to": "이솔라", "why": "MW5 번역과 맞춤 (MW5 7행)"}
 {"en": "Keshik", "from": ["케시크"], "to": "케식", "why": "다수 표기(37:1)"}
 {"en": "Mech ?Lab", "from": ["메크랩", "메크 랩"], "to": "메크 연구소", "why": "다수 표기(11:4)"}
 {"en": "battle armor", "from": ["전투 아머", "배틀아머"], "to": "배틀 아머", "why": "다수 표기(27:18)"}
@@ -31,15 +31,15 @@
 {"en": "Storm ?crow", "from": ["스톰 크로우"], "to": "스톰크로우", "why": "영어가 한 낱말, 2:2"}
 {"en": "Summoner", "from": ["서모너"], "to": "서머너", "why": "영어 발음"}
 {"en": "Hellbringer", "from": ["헬 브링어"], "to": "헬브링어", "why": "다수 표기(5:1)"}
-{"en": "Executioner", "from": ["익스큐저너"], "to": "익스큐셔너", "why": "영어 발음"}
+{"en": "Executioner", "from": ["익스큐셔너"], "to": "익스큐저너", "why": "MW5 번역과 맞춤 (MW5 4행)"}
 {"en": "Timber ?wolf", "from": ["팀버울프"], "to": "팀버 울프", "why": "다수 표기(12:1)"}
 {"en": "Kit Fox|KFX", "from": ["킷 폭스"], "to": "키트 폭스", "why": "다수 표기(27:3). 부위 이름 27행이 키트 폭스"}
 {"en": "Lacerator", "from": ["라셀레이터"], "to": "래서레이터", "why": "영어 발음"}
 {"en": "\\bXP\\b", "from": ["XP"], "to": "경험치", "why": "다수 표기(58:20)"}
 {"en": "San Tropez", "from": ["산 트로페즈", "산트로페"], "to": "산 트로페", "why": "다수 표기(11:7)"}
-{"en": "Light Assault|ALAG", "from": ["경 강습 부대", "경 강습 그룹"], "to": "경 강습대", "why": "다수 표기(36:15)"}
+{"en": "Light Assault|ALAG", "from": ["경 강습 부대", "경 강습 그룹", "경 강습대"], "to": "경강습단", "why": "MW5 번역과 맞춤 (MW5 6행)"}
 {"en": "Lyran Commonwealth", "from": ["라이라 연방", "라이란 공화국"], "to": "라이란 연방", "why": "다수 표기"}
-{"en": "Capellan", "from": ["카펠란"], "to": "카펠라", "why": "다수 표기(22:4)"}
+{"en": "Capellan", "from": ["카펠라"], "to": "카펠란", "why": "MW5 번역과 맞춤 (MW5 237행)"}
 {"en": "Turtle Bay", "from": ["터틀베이"], "to": "터틀 베이", "why": "다수 표기(56:3)"}
 {"en": "Granite", "from": ["그래닛", "그래니트"], "to": "그라나이트", "why": "다수 표기(11:4)"}
 {"en": "heavy hitter", "from": ["4번 타자", "4번타자"], "to": "주력 기체", "why": "heavy hitters: 야구 비유를 뜻으로"}
@@ -63,11 +63,11 @@
 {"en": "", "from": ["거에요"], "to": "거예요", "why": "맞춤법"}
 {"en": "", "from": ["수 밖에"], "to": "수밖에", "why": "맞춤법 (밖에는 조사)"}
 {"en": "", "from": ["안돼"], "to": "안 돼", "why": "맞춤법 (금지·부정의 '안 돼')"}
-{"en": "Succession War", "from": ["계승권 전쟁"], "to": "계승 전쟁", "why": "다수 표기(91:11)"}
+{"en": "Succession War", "from": ["계승권 전쟁", "승계 전쟁"], "to": "계승 전쟁", "why": "다수 표기(91:11)"}
 {"en": "Shadow Hawk", "from": ["섀도우호크", "쉐도우호크"], "to": "섀도우 호크", "why": "다수 표기(18:7)"}
 {"en": "Lyran", "from": ["라일라"], "to": "라이란", "why": "다수 표기(18:3)"}
-{"en": "Capellan Confederation", "from": ["카펠라 대연방국", "카펠라 연방국", "카펠라 연방"], "to": "카펠라 대연방", "why": "표기를 하나로(대연방 6, 대연방국 7, 연방국 2, 연방 1)"}
-{"en": "Free Worlds League", "from": ["자유 세계 동맹", "자유 세계 연맹"], "to": "자유 행성 연맹", "why": "다수 표기(6:4)"}
+{"en": "Capellan Confederation", "from": ["카펠란 대연방국", "카펠란 대연방", "카펠란 연방국", "카펠란 연방", "카펠라 대연방국", "카펠라 대연방", "카펠라 연방국", "카펠라 연방"], "to": "카펠란 연합", "why": "MW5 번역과 맞춤 (MW5 134행)"}
+{"en": "Free Worlds League", "from": ["자유 세계 동맹", "자유 세계 연맹", "자유 행성 연맹"], "to": "자유 행성 연대", "why": "MW5 번역과 맞춤 (MW5 125행)"}
 {"en": "Kell Hounds", "from": ["켈하운드"], "to": "켈 하운드", "why": "다수 표기(18:1)"}
 {"en": "Wolf Spiders", "from": ["늑대 거미", "울프 스파이더"], "to": "늑대거미", "why": "다수 표기(41:2)"}
 {"en": "warden beliefs", "from": ["감시자로서의"], "to": "감시파로서의", "why": "Warden 은 여기서 정파 이름(감시파)"}
@@ -75,7 +75,7 @@
 {"en": "\\bLZ\\b", "from": ["착륙지점", "작전 지역"], "to": "착륙 지점", "why": "LZ = 착륙 지점(다수 표기 51행). 띄어쓰기와 잘못 옮긴 행을 맞춤"}
 {"en": "unguided", "from": ["무 유도"], "to": "무유도", "why": "접두사 '무-'는 붙여 씀. 3차 검수 지적"}
 {"en": "SOKOL", "from": ["SOKOL"], "to": "소콜", "why": "다수 표기(35:3)"}
-{"en": "battle ?grid", "from": ["배틀 그리드", "배틀그리드"], "to": "전술 지도", "why": "다수 표기(5:3), 설정·조작 화면의 표기"}
+{"en": "battle ?grid", "from": ["배틀 그리드", "전술 지도"], "to": "배틀그리드", "why": "MW5 번역과 맞춤 (MW5 5행)"}
 {"en": "Large Lasers", "from": ["대구경 레이저"], "to": "대형 레이저", "why": "다수 표기(9:3)"}
 {"en": "preset", "from": ["사전 설정"], "to": "프리셋", "why": "다수 표기(14:7)"}
 {"en": "Smoke 'em out|until all threats|has been dealt with|Rid the battlefield|Scouting patrol eliminated|remove that target from the field", "from": ["배제"], "to": "제거", "why": "적을 없앤다는 뜻의 일본어식 '배제'. 3차 검수 지적"}
@@ -83,3 +83,87 @@
 {"en": "Repair Bay", "from": ["리페어 베이", "수리 격납고"], "to": "수리 베이", "why": "다수 표기(8:2). 3차 검수 지적"}
 {"en": "Killers", "from": ["킬러들", "킬러"], "to": "킬러즈", "why": "해적 집단 이름의 다수 표기(65행). 3차 검수 지적"}
 {"en": "Though initially carrying a blistering array", "from": ["'메크"], "to": "메크", "why": "영어 'Mech 의 생략 부호가 따옴표로 남은 것"}
+{"en": "Jump ?Ship", "from": ["점프쉽", "점프십", "점프 쉽"], "to": "도약선", "why": "MW5 번역과 맞춤 (MW5 74행)"}
+{"en": "Periphery", "from": ["변경"], "to": "변경 우주", "why": "MW5 번역과 맞춤 (MW5 55행)"}
+{"en": "Steiner", "from": ["슈타이너"], "to": "스타이너", "why": "MW5 번역과 맞춤 (MW5 376행)"}
+{"en": "Coordinator", "from": ["코디네이터"], "to": "조율자", "why": "MW5 번역과 맞춤 (MW5 62행)", "not": "stunt"}
+{"en": "Tai-sa", "from": ["대령"], "to": "대좌", "why": "MW5 번역과 맞춤 (MW5 65행)"}
+{"en": "REVIVAL", "from": ["소생 작전"], "to": "부활 작전", "why": "MW5 번역과 맞춤 (MW5 8행)"}
+{"en": "surat", "from": ["수라트"], "to": "수랏", "why": "MW5 번역과 맞춤 (MW5 63행)"}
+{"en": "touman", "from": ["두만"], "to": "투만", "why": "MW5 번역과 맞춤 (MW5 7행)"}
+{"en": "Trial of Refusal", "from": ["거부의 재판", "거부 재판"], "to": "거부의 시련", "why": "MW5 번역과 맞춤 (MW5 시련 54행)"}
+{"en": "\\btrials?\\b", "from": ["재판"], "to": "시련", "why": "MW5 번역과 맞춤 (MW5 54행. MW5에서 소유자가 정한 표기: 클랜의 Trial은 싸워서 치르는 것)", "not": "court|\\btried\\b"}
+{"en": "stravag", "from": ["이 개새끼들", "개새끼들", "개자식들", "젠장할", "젠장", "제기랄", "제길", "빌어먹을", "우라질", "씨발", "개같은"], "to": "스트라바그", "why": "MW5 번역과 맞춤 (MW5 44행. 2027-01-01 소유자 결정)"}
+{"en": "stravags on Londerholm", "from": ["론더홀름 새끼들이"], "to": "론더홀름의 스트라바그들이", "why": "MW5 번역과 맞춤 (MW5 스트라바그 44행)"}
+{"en": "free ?birth", "from": ["자유 태생"], "to": "잡생", "why": "MW5 번역과 맞춤 (MW5 76행. 2027-01-01 소유자 결정: 멸칭 freebirth는 잡생)"}
+{"en": "Armed to the teeth", "from": ["제기랄"], "to": "잡생", "why": "MW5 번역과 맞춤 (MW5 감탄사로 쓴 Freebirth!)"}
+{"en": "free ?born", "from": ["자유 태생"], "to": "잡생", "why": "MW5 번역과 맞춤 (MW5 14행. 적을 낮춰 부르는 freeborn만. 신분을 가리키는 행은 자유 태생으로 둠)", "not": "posing as a freeborn warrior|mostly freeborn Epsilon|shun him as freeborn|But I am freeborn|veterans, freeborns, and malcontents|Just a freeborn marked up|adopted a freeborn into|freeborn spheroid to MechWarrior|something no freeborn has done|freeborn predjudices|Born of freeborn technicians|her freeborn family|his freeborn status|freeborn bondsman|freeborn welp|why freeborns are unworthy|rely on the word of freeborns|talk like a freeborn|talking like a Freeborn|speaking like a freeborn|Not bad for a Wolf freeborn|This freeborn Wolf|This freeborn just scored|Typical freeborn|your freeborn mouth|freeborn scientists with more spine|Despite their heritage as freeborn|freeborn civilians|trafficking these freeborns"}
+{"en": "DCMS", "from": ["드라코니스 연맹 동원군", "연맹 동원군", "동원군"], "to": "DCMS", "why": "MW5 번역과 맞춤 (MW5 143행. 2027-01-01 소유자 결정)", "read": "에스"}
+{"en": "\\bISF\\b|Internal Security", "from": ["방첩대"], "to": "ISF", "why": "MW5 번역과 맞춤 (MW5 86행. 2027-01-01 소유자 결정)", "read": "에프"}
+{"en": "crusader", "from": ["원정파"], "to": "십자군파", "why": "MW5 번역과 맞춤 (MW5 11행)"}
+{"en": "Grand Council", "from": ["대의회"], "to": "대평의회", "why": "MW5 번역과 맞춤 (MW5 3행)"}
+{"en": "machine ?gun", "from": ["머신건"], "to": "기관총", "why": "MW5 번역과 맞춤 (MW5 51행)"}
+{"en": "Active Probe", "from": ["액티브 프로브"], "to": "능동 감지기", "why": "MW5 번역과 맞춤 (MW5 16행)"}
+{"en": "^TAG$|FIRE TAG", "from": ["태그"], "to": "TAG", "why": "MW5 번역과 맞춤 (MW5 195행)"}
+{"en": "Targeting Computer", "from": ["조준 컴퓨터"], "to": "사격 통제 컴퓨터", "why": "MW5 번역과 맞춤 (MW5 14행)"}
+{"en": "Endo[ -]Steel", "from": ["엔도 강철", "엔도 강"], "to": "엔도 스틸", "why": "MW5 번역과 맞춤 (MW5 9행)"}
+{"en": "Ferro[ -]Fibrous", "from": ["철 섬유"], "to": "철섬유", "why": "MW5 번역과 맞춤 (MW5 7행)"}
+{"en": "actuator", "from": ["구동기"], "to": "액추에이터", "why": "MW5 번역과 맞춤 (MW5 90행)"}
+{"en": "spaceport", "from": ["우주 공항", "우주공항", "스페이스포트"], "to": "우주항", "why": "MW5 번역과 맞춤 (MW5 70행)"}
+{"en": "aero ?space", "from": ["항공 우주", "에어로스페이스"], "to": "항공우주", "why": "MW5 번역과 맞춤 (MW5 23행)"}
+{"en": "air ?strike", "from": ["공중 폭격"], "to": "공습", "why": "MW5 번역과 맞춤 (MW5 72행)"}
+{"en": "C-?Bills?", "from": ["컴스타 빌"], "to": "C-빌", "why": "MW5 번역과 맞춤 (MW5 151행)"}
+{"en": "tonnage", "from": ["톤 수"], "to": "톤수", "why": "MW5 번역과 맞춤 (MW5 톤수 18행, 톤 수 3행)"}
+{"en": "throttle", "from": ["동력"], "to": "스로틀", "why": "MW5 번역과 맞춤 (MW5 70행)"}
+{"en": "structure", "from": ["골격"], "to": "구조", "why": "MW5 번역과 맞춤 (MW5 구조 41행, 골격 8행)"}
+{"en": "\\bheavy\\b", "from": ["중량"], "to": "헤비", "why": "MW5 번역과 맞춤 (MW5 메크 급 이름 헤비 176행)", "not": "ultra-heavy|Originally designed by Triad Technologies"}
+{"en": "Bounty Hunter", "from": ["바운티 헌터"], "to": "현상금 사냥꾼", "why": "MW5 번역과 맞춤 (MW5 83행)"}
+{"en": "Annihilator", "from": ["어나힐레이터"], "to": "어나이얼레이터", "why": "MW5 번역과 맞춤 (MW5 4행)"}
+{"en": "Arc-Royal", "from": ["아크로얄"], "to": "아크로열", "why": "MW5 번역과 맞춤 (MW5 7행)"}
+{"en": "Blackhearts", "from": ["블랙 하트"], "to": "블랙하츠", "why": "MW5 번역과 맞춤 (MW5 2행)"}
+{"en": "Boreal", "from": ["보레알"], "to": "보리얼", "why": "MW5 번역과 맞춤 (MW5 12행)"}
+{"en": "Burton", "from": ["버튼"], "to": "버턴", "why": "MW5 번역과 맞춤 (MW5 3행)"}
+{"en": "Rothroc", "from": ["로스록"], "to": "로스로크", "why": "MW5 번역과 맞춤 (MW5 2행)"}
+{"en": "Nik's Cavaliers", "from": ["닉의 기병대"], "to": "니크의 카발리어스", "why": "MW5 번역과 맞춤 (MW5 41행. 니크는 MW5에서 소유자가 정한 표기)"}
+{"en": "Concordat", "from": ["협정국"], "to": "협약", "why": "MW5 번역과 맞춤 (MW5 9행)"}
+{"en": "Coventry", "from": ["코벤트리"], "to": "코번트리", "why": "MW5 번역과 맞춤 (MW5 14행)"}
+{"en": "Edgar", "from": ["에드거"], "to": "에드가", "why": "MW5 번역과 맞춤 (MW5 8행)"}
+{"en": "Inclination", "from": ["인크리네이션"], "to": "인클리네이션", "why": "MW5 번역과 맞춤 (MW5 34행)"}
+{"en": "Freeman", "from": ["프리맨"], "to": "프리먼", "why": "MW5 번역과 맞춤 (MW5 4행)"}
+{"en": "Harasser", "from": ["해러서"], "to": "하라서", "why": "MW5 번역과 맞춤 (MW5 5행)"}
+{"en": "Hatchetman", "from": ["해칫맨"], "to": "해챗맨", "why": "MW5 번역과 맞춤 (MW5 19행)"}
+{"en": "Hegemony", "from": ["테란 제국", "지구 제국", "테란 헤게모니"], "to": "테란 패권령", "why": "MW5 번역과 맞춤 (MW5 패권령 11행)"}
+{"en": "Highlanders", "from": ["하일랜더스"], "to": "하이랜더스", "why": "MW5 번역과 맞춤 (MW5 8행)"}
+{"en": "Jamison", "from": ["재미슨"], "to": "제이미슨", "why": "MW5 번역과 맞춤 (MW5 4행)"}
+{"en": "Kallon", "from": ["카론"], "to": "칼론", "why": "MW5 번역과 맞춤 (MW5 4행)"}
+{"en": "Magistracy", "from": ["집정국"], "to": "행정구", "why": "MW5 번역과 맞춤 (MW5 15행. MW5에서 소유자가 정한 표기)"}
+{"en": "McKinnon", "from": ["매키넌"], "to": "맥키넌", "why": "MW5 번역과 맞춤 (MW5 5행)"}
+{"en": "Rashpur", "from": ["라시푸르"], "to": "래시퍼", "why": "MW5 번역과 맞춤 (MW5 5행)"}
+{"en": "Reunification War", "from": ["재통일 전쟁", "통일 전쟁"], "to": "재통합 전쟁", "why": "MW5 번역과 맞춤 (MW5 5행)"}
+{"en": "Rubellite", "from": ["루베라이트"], "to": "루벨라이트", "why": "MW5 번역과 맞춤 (MW5 5행)"}
+{"en": "Tourmaline", "from": ["전기석"], "to": "토르말린", "why": "MW5 번역과 맞춤 (MW5 7행)"}
+{"en": "Ryana", "from": ["라이아나"], "to": "리아나", "why": "MW5 번역과 맞춤 (MW5 305행)"}
+{"en": "Silvan", "from": ["실번"], "to": "실반", "why": "MW5 번역과 맞춤 (MW5 16행)"}
+{"en": "Sim ?Pod", "from": ["심 포드"], "to": "심포드", "why": "MW5 번역과 맞춤 (MW5 10행)"}
+{"en": "Sortek", "from": ["소텍"], "to": "소르텍", "why": "MW5 번역과 맞춤 (MW5 62행)"}
+{"en": "Stein's Folly", "from": ["슈타인즈 폴리"], "to": "스타인스 폴리", "why": "MW5 번역과 맞춤 (MW5 4행)"}
+{"en": "Takeda", "from": ["타케다"], "to": "다케다", "why": "MW5 번역과 맞춤 (MW5 15행)"}
+{"en": "UrbanMech", "from": ["어번메크"], "to": "어반메크", "why": "MW5 번역과 맞춤 (MW5 5행)"}
+{"en": "Earthwerks", "from": ["어스워크스"], "to": "어스웍스", "why": "MW5 번역과 맞춤 (MW5 32행)"}
+{"en": "Candace", "from": ["캔더스"], "to": "캔디스", "why": "MW5 번역과 맞춤 (MW5 14행)"}
+{"en": "Agincourt", "from": ["아쟁쿠르"], "to": "아젠코트", "why": "MW5 번역과 맞춤 (MW5 3행)"}
+{"en": "Arcturan", "from": ["아크튜러스"], "to": "아크투란", "why": "MW5 번역과 맞춤 (MW5 120행)"}
+{"en": "StarCorps", "from": ["스타코프 중공업"], "to": "스타코프스 인더스트리", "why": "MW5 번역과 맞춤 (MW5 4행)"}
+{"en": "Awesome", "from": ["오우썸"], "to": "어썸", "why": "MW5 번역과 맞춤 (MW5 3행)"}
+{"en": "Centurion", "from": ["센추리온"], "to": "센츄리온", "why": "MW5 번역과 맞춤 (MW5 20행)"}
+{"en": "Jager ?Mech", "from": ["재거메크"], "to": "예거메크", "why": "MW5 번역과 맞춤 (MW5 4행)"}
+{"en": "", "from": ["메크워리어"], "to": "멕워리어", "why": "MW5 번역과 맞춤: 영어에 이 이름이 없는 행에도 적용"}
+{"en": "", "from": ["이너 스피어"], "to": "이너스피어", "why": "MW5 번역과 맞춤: 영어에 이 이름이 없는 행에도 적용"}
+{"en": "", "from": ["성간 연맹"], "to": "성간 연대", "why": "MW5 번역과 맞춤: 영어에 이 이름이 없는 행에도 적용"}
+{"en": "", "from": ["드롭쉽"], "to": "강습상륙함", "why": "MW5 번역과 맞춤: 영어에 이 이름이 없는 행에도 적용"}
+{"en": "", "from": ["터렛"], "to": "포탑", "why": "MW5 번역과 맞춤: 영어에 이 이름이 없는 행에도 적용"}
+{"en": "", "from": ["원정파"], "to": "십자군파", "why": "MW5 번역과 맞춤: 영어에 이 이름이 없는 행에도 적용"}
+{"en": "", "from": ["앰피지안", "앰피지언", "암피지안"], "to": "암피지언", "why": "MW5 번역과 맞춤: 영어에 이 이름이 없는 행에도 적용"}
+{"en": "space ?port|space sport", "from": ["우주 공항", "우주공항"], "to": "우주항", "why": "MW5 번역과 맞춤 (MW5 70행)", "not": "aerospace port"}
+{"en": "Clan Council", "from": ["클랜 대의회"], "to": "클랜 평의회", "why": "MW5 번역과 맞춤 (MW5 평의회 12행)"}
+{"en": "Bending rules in a trail|regroup for phase 2|took heavy losses clearing out the Luthien Armor Works campus|We have yet to meet the .Mech on the battlefield", "from": ["재판"], "to": "시련", "why": "MW5 번역과 맞춤 (MW5 54행. 영어에 trial이 없는 행)"}
