@@ -24,7 +24,7 @@
 - 번역이 없어 영어로 나오던 행 중 6,342행을 새로 번역했습니다. 부호·약어·개발용 문자열 등은 영어로 두었습니다.
 - 고친 뒤의 표 전체를 한 번 더 읽어(3차 검수) 남은 오역과 표기 불일치를 고쳤습니다.
 - 같은 이름이 여러 표기로 적힌 것을 다수 표기로 통일했습니다 (메크워리어, 클랜 ○○, 호출 부호 하나/둘/셋, 항성 합중국, 루시엔 장갑 공업 등).
-- 글꼴 pak 과 적용 방법은 원본과 같습니다. 수정본은 [`Build/Mechwarrior_5_Clans_Korean_Localization.zip`](./Build/Mechwarrior_5_Clans_Korean_Localization.zip) 입니다.
+- 글꼴 pak 과 적용 방법은 원본과 같습니다. 수정본은 [릴리스](https://github.com/tlsgo77-guy/Mechwarrior-5-Clans-Korean-Localization/releases/latest)에서 받을 수 있고, 같은 파일이 [`Build/Mechwarrior_5_Clans_Korean_Localization.zip`](./Build/Mechwarrior_5_Clans_Korean_Localization.zip) 에도 있습니다.
 
 **한계:** 검수와 번역은 모두 AI 가 했고 사람이 한 줄씩 확인하지 않았습니다. 게임을 설치하지 않은 상태에서 한 작업이라 화면에서 확인한 것도 없습니다.
 무엇을 어떻게 했고 무엇을 확인하지 못했는지는 [`review/README.md`](./review/README.md) 에 있습니다.
@@ -39,13 +39,13 @@
 ### Microsoft Store (Xbox 게임패스)
 - 유정군의게임이야기 유튜브의 [메카닉 액션! [멕워리어 5: 클랜], 한글패치 플레이](https://youtu.be/rPl0k_YDFlU) 영상을 참고하시길 바랍니다.
 ### 스팀판
-1. [「`스팀워크샵`」](https://steamcommunity.com/sharedfiles/filedetails/?id=3844782763)에서 해당 모드를 구독합니다.
+1. [「`스팀워크샵`」](https://steamcommunity.com/sharedfiles/filedetails/?id=3844782763)에서 해당 모드를 구독합니다. (※ 워크샵 모드는 원본 번역입니다. 이 포크의 검수본은 아래 에픽스토어 항목의 방법으로 직접 복사해 설치합니다.)
 ### 에픽스토어
-1. [Release](https://github.com/angel606k/Mechwarrior-5-Clans-Korean-Localization/releases/latest)에 있는 최신버전의 한글패치를 다운로드 합니다.<br>
+1. [Release](https://github.com/tlsgo77-guy/Mechwarrior-5-Clans-Korean-Localization/releases/latest)에 있는 최신버전의 한글패치(검수본)를 다운로드 합니다.<br>
 (※ Mechwarrior_5_Clans_Korean_Localization.zip 파일을 다운로드 합니다.)<br>
 (※ Source code 의 다운로드는 불필요 합니다.)
 2. 맥워리어5 클랜이 설치된 디렉터리 (스팀, 게임패스버전 경로 상이, 스팀판의경우 일반적으로 `C:\Program files\Steam\steamapps\common\MechWarrior 5 Clans`)로 이동합니다.
-3. 다운로드 한 파일 [Mechwarrior_5_Clans_Korean_Localization.zip](https://github.com/angel606k/Mechwarrior-5-Clans-Korean-Localization/releases/latest)의 압축을 해제하여 `\MW5Clans\Content` 에 복사합니다.
+3. 다운로드 한 파일 [Mechwarrior_5_Clans_Korean_Localization.zip](https://github.com/tlsgo77-guy/Mechwarrior-5-Clans-Korean-Localization/releases/latest)의 압축을 해제하여 `\MW5Clans\Content` 에 복사합니다.
 4. 멕워리어5 클랜를 실행하여 Options -> Language 옵션을 Korea(South Korea)으로 선택하시면 언어 변경이 완료됩니다.
   (※ 한국어(북한) 언어는 번역 디버그용입니다.) 
 <!--
