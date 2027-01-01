@@ -20,13 +20,15 @@
 
 원본([angel606k/Mechwarrior-5-Clans-Korean-Localization](https://github.com/angel606k/Mechwarrior-5-Clans-Korean-Localization))의 번역표 25,209행을 게임의 영어 원문과 대조해 고친 판입니다.
 
-- 기존 번역 17,939행 중 4,475행의 문장을 고쳤습니다 (오역, 빠진 내용, 오탈자, 용어 표기, 일괄 치환 사고로 깨진 문장).
-- 번역이 없어 영어로 나오던 행 중 6,342행을 새로 번역했습니다. 부호·약어·개발용 문자열 등은 영어로 두었습니다.
+- 기존 번역 17,939행 중 4,551행의 문장을 고쳤습니다 (오역, 빠진 내용, 오탈자, 용어 표기, 일괄 치환 사고로 깨진 문장).
+- 번역이 없어 영어로 나오던 행 중 6,341행을 새로 번역했습니다. 부호·약어·개발용 문자열 등은 영어로 두었습니다.
 - 고친 뒤의 표 전체를 한 번 더 읽어(3차 검수) 남은 오역과 표기 불일치를 고쳤습니다.
 - 같은 이름이 여러 표기로 적힌 것을 다수 표기로 통일했습니다 (클랜 ○○, 호출 부호 하나/둘/셋, 항성 합중국, 루시엔 장갑 공업 등).
 - 앞 작품 MW5: Mercenaries 의 한글 번역([검수본](https://github.com/tlsgo77-guy/Mechwarrior-5-Korean-Localization))과 용어를 맞췄습니다 (2,132행):
   멕워리어, 이너스피어, 성간 연대, 강습상륙함, 도약선, 조종석, 포탑, 클랜의 Trial 은 시련, 스트라바그·잡생, DCMS·ISF 등.
   클랜 계급(스타 커널, 스타 캡틴 …)과 선창자는 이 번역의 표기를 MW5 쪽이 따랐습니다.
+- 두 번역에서 표기가 갈리던 말 8개도 같은 말로 맞췄습니다 (124행): 로드아웃, 쿨다운, Salvage 는 회수·회수품, WarShip 은 전함,
+  Military District 는 군관구, 랜스메이트·스타메이트, 메크 베이, NARC·비컨.
 - 글꼴 pak 과 적용 방법은 원본과 같습니다. 수정본은 [릴리스](https://github.com/tlsgo77-guy/Mechwarrior-5-Clans-Korean-Localization/releases/latest)에서 받을 수 있고, 같은 파일이 [`Build/Mechwarrior_5_Clans_Korean_Localization.zip`](./Build/Mechwarrior_5_Clans_Korean_Localization.zip) 에도 있습니다.
 
 **한계:** 검수와 번역은 모두 AI 가 했고 사람이 한 줄씩 확인하지 않았습니다. 게임을 설치하지 않은 상태에서 한 작업이라 화면에서 확인한 것도 없습니다.

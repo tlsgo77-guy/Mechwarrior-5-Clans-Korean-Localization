@@ -167,3 +167,22 @@
 {"en": "space ?port|space sport", "from": ["우주 공항", "우주공항"], "to": "우주항", "why": "MW5 번역과 맞춤 (MW5 70행)", "not": "aerospace port"}
 {"en": "Clan Council", "from": ["클랜 대의회"], "to": "클랜 평의회", "why": "MW5 번역과 맞춤 (MW5 평의회 12행)"}
 {"en": "Bending rules in a trail|regroup for phase 2|took heavy losses clearing out the Luthien Armor Works campus|We have yet to meet the .Mech on the battlefield", "from": ["재판"], "to": "시련", "why": "MW5 번역과 맞춤 (MW5 54행. 영어에 trial이 없는 행)"}
+{"en": "load-?outs?", "from": ["탑재 무장", "무장 구성"], "to": "로드아웃", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (로드아웃)"}
+{"en": "cool-?\\s?downs?", "from": ["쿨타임", "쿨 다운"], "to": "쿨다운", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (쿨다운)"}
+{"en": "Salvage Claim Upgrade", "from": ["노획품 회수 업그레이드"], "to": "회수 수량 업그레이드", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Salvage = 회수). \"Current Salvage Claim\" 행의 회수 수량과 같게"}
+{"en": "Unclaimed salvage", "from": ["회수되지 않은 노획물이 있습니다"], "to": "선택하지 않은 회수품이 남아 있습니다", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Salvage = 회수품). 회수가 겹치지 않게"}
+{"en": "Max Salvage Claim", "from": ["전리품 인양 가능 수치"], "to": "회수 가능 수치", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Salvage = 회수)"}
+{"en": "Salvage Bonus", "from": ["노획품 보너스"], "to": "회수 보너스", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Salvage = 회수). \"Total Salvage Bonus\" 행과 같게"}
+{"en": "acquired as salvage", "from": ["노획, 선물"], "to": "회수품, 선물", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Salvage = 회수품)"}
+{"en": "either stolen or salvaged", "from": ["도난품, 노획, 인양되어 재활용된"], "to": "도난품이거나 회수하여 재활용한", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Salvage = 회수). salvaged 한 낱말이 노획·인양 둘로 옮겨져 있었음"}
+{"en": "salvag", "from": ["노획품", "노획물", "인양품"], "to": "회수품", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Salvage = 회수품)"}
+{"en": "salvag", "from": ["노획", "인양"], "to": "회수", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Salvage = 회수)"}
+{"en": "warship", "from": ["전투함"], "to": "전함", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (WarShip = 전함). 바다의 군함을 말하는 행은 제외", "not": "water-bound"}
+{"en": "military district", "from": ["군사 지구", "군사지구", "군사 구역", "군사구역", "군사구", "군구"], "to": "군관구", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Military District = 군관구)"}
+{"en": "lance-?\\s?mate", "from": ["랜스원", "랜스 메이트", "랜스 동료"], "to": "랜스메이트", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Lancemate = 랜스메이트)"}
+{"en": "your starmate, not the", "from": ["같은 스타 대원"], "to": "당신의 스타메이트", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Starmate = 스타메이트)"}
+{"en": "star-?\\s?mate", "from": ["스타 메이트"], "to": "스타메이트", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Starmate = 스타메이트, 랜스메이트처럼 붙여 씀)"}
+{"en": "mech\\s?bay", "from": ["메크 격납고", "메크베이"], "to": "메크 베이", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 ('Mech Bay = 메크 베이)"}
+{"en": "\\bNARC\\b", "from": ["나크 신호기"], "to": "NARC", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (NARC 는 TAG·ECM 처럼 영문 대문자). 영어에 Beacon 이 없는 행", "read": "나크"}
+{"en": "\\bNARC\\b", "from": ["나크", "나르크", "Narc"], "to": "NARC", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (NARC 는 TAG·ECM 처럼 영문 대문자)", "read": "나크"}
+{"en": "missile beacon|^\\s*beacon\\s*$|narc beacon", "from": ["비콘"], "to": "비컨", "why": "주인 결정(2027-01-01): MW5 번역과 같은 말로 (Beacon = 비컨, 표준 표기)"}
