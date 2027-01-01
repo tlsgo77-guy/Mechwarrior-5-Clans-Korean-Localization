@@ -1,0 +1,123 @@
+{"id": 23, "sev": "minor", "type": "term", "why": "Sibkin(동기)을 sibko(집단)인 '시브코'로 적음", "fix": "아레나에서 자신의 시브킨과 대전"}
+{"id": 39, "sev": "minor", "type": "meaning", "why": "AI 난이도 Recruit는 신병인데 '지원병'으로 번역됨", "fix": "신병"}
+{"id": 47, "sev": "minor", "type": "typo", "why": "'시간이 초과하기 전에'는 비문", "fix": "제한 시간이 끝나기 전에 최다 킬을 획득하라."}
+{"id": 57, "sev": "minor", "type": "meaning", "why": "each participant(AI 포함 모든 참가자)를 '플레이어'로 옮김", "fix": "각 참가자의 리스폰 가능 횟수"}
+{"id": 67, "sev": "major", "type": "meaning", "why": "Trial Terms는 재판 조건인데 '재판 기간'으로 번역됨", "fix": "재판 조건"}
+{"id": 73, "sev": "minor", "type": "typo", "why": "조사 오류 '클랜 울프으로'", "fix": "투카이드 전투는 끝났습니다. 그리고 그와 함께 클랜의 침공도 끝났습니다. 하지만 이제 다른 클랜들의 분노는 클랜 울프로 향하고 있습니다. 머지않아 당신은 다시 한번 전투에 소집될지도 모릅니다. 병영의 심포드를 사용하여 이전 전투들을 다시 확인해 보십시오.\r\n\r\n당신의 공적을 인정하여, 클랜의 메크 시장을 자유롭게 이용할 수 있는 권한이 부여되며, 케렌스키가 부족할 때마다 추가 물량이 지급될 것입니다."}
+{"id": 74, "sev": "minor", "type": "typo", "why": "여는 따옴표가 빠짐", "fix": "'투카이드의 울프' 캠페인 완료"}
+{"id": 77, "sev": "major", "type": "meaning", "why": "heavy 'Mech(중량급)를 '중형급'으로 번역, artillery는 '포병'", "fix": "제 9군단이 퇴각하고 있습니다. 그들의 포병대와 중량급 메크가 북서쪽으로 철수하는 것을 봤습니다."}
+{"id": 82, "sev": "minor", "type": "meaning", "why": "house train(길들이기·배변 훈련)을 '집에서 훈련'으로 직역", "fix": "어쨌든 누군가는 라그나르를 길들여야 하니까."}
+{"id": 92, "sev": "minor", "type": "meaning", "why": "이미 야망에 판단이 흐려졌다는 말인데 '오판하지는 마라'는 경고로 바뀜", "fix": "하지만 너는 야망 때문에 판단이 흐려졌다. 라나... 그녀는 우리 최고의 전사 중 한 명이다."}
+{"id": 98, "sev": "major", "type": "meaning", "why": "your own failures(너 자신의 실패)를 '우리의 과오'로 번역해 대상이 틀림", "fix": "그러면 너 자신의 실패를 안고 살면서 얼마나 안일할 수 있는지 뼈저리게 알게 될 거야."}
+{"id": 102, "sev": "minor", "type": "term", "why": "Wolf Guards는 다른 행에서 '울프 근위대'", "fix": "내가 무슨 잘못을 한 거야? 왜 우리를 떠나 제 11 울프 근위대로 간 거야?"}
+{"id": 104, "sev": "minor", "type": "typo", "why": "'뭉게' → '뭉개'", "fix": "차라리 저 자유 태생의 얼굴을 뭉개 버리는 게 낫겠어."}
+{"id": 105, "sev": "minor", "type": "typo", "why": "'뼈 저리게' → '뼈저리게'", "fix": "율릭과 나타샤가 그들의 밑에서는 내 미래가 없다는 것을 뼈저리게 깨닫게 해줬으니까."}
+{"id": 112, "sev": "minor", "type": "typo", "why": "'멍청하게 굴 거 생각하지 않는다'는 비문", "fix": "나는 너를 바보로 여기지 않았다, 루닉."}
+{"id": 123, "sev": "minor", "type": "typo", "why": "'좋은 것이지' → '좋은 것인지'", "fix": "그래서 그 결과가 우리에게 얼마나 좋은 것인지 보십시오."}
+{"id": 129, "sev": "minor", "type": "term", "why": "Kerensky를 '켈렌스키'로 적음", "fix": "피곤한 것 같군요, 일칸 케렌스키."}
+{"id": 130, "sev": "minor", "type": "meaning", "why": "giving way(굴복해 가는 중)를 미래 예측 '굴복할 것이다'로 번역", "fix": "논리와 이성이 분노와 광기에 밀려나고 있군..."}
+{"id": 132, "sev": "minor", "type": "typo", "why": "여는 따옴표 누락, 원문에 없는 '모든'", "fix": "'섬광 폭풍' 캠페인을 완료한다."}
+{"id": 147, "sev": "minor", "type": "meaning", "why": "Bids는 배챌의 '입찰'인데 '명하기를'로 번역됨", "fix": "사칸 카브린스키의 입찰..."}
+{"id": 148, "sev": "minor", "type": "typo", "why": "여는 따옴표 누락, 원문에 없는 '모든', 캠페인명 '울프들'이 다른 행의 '울프'와 다름", "fix": "'투카이드의 울프' 캠페인 완료."}
+{"id": 149, "sev": "minor", "type": "meaning", "why": "claimed(확보·획득)를 '영입한다'로 번역하고 완료형이 아님", "fix": "나이트 자일과 에번 재규어를 고스트 베어 클랜의 것으로 확보."}
+{"id": 152, "sev": "major", "type": "meaning", "why": "원문 in a mission은 각 섀시를 임무에서 사용하라는 뜻인데 '하나의 임무에서 모든 섀시'로 조건이 달라짐 (불확실)", "fix": "'투카이드의 울프'에 추가된 각 메크 섀시를 임무에서 사용."}
+{"id": 153, "sev": "major", "type": "meaning", "why": "원문 in a mission은 각 섀시를 임무에서 사용하라는 뜻인데 '하나의 임무에서 모든 섀시'로 조건이 달라짐 (불확실)", "fix": "'섬광 폭풍'에 추가된 각 메크 섀시를 임무에서 사용."}
+{"id": 156, "sev": "minor", "type": "meaning", "why": "업적명 Resilience(불굴·회복력)를 '탄력'으로 번역", "fix": "불굴"}
+{"id": 157, "sev": "minor", "type": "typo", "why": "여는 따옴표 누락, 어순이 어색함", "fix": "'섬광 폭풍' 배틀메크만 사용하여 임무 완료."}
+{"id": 161, "sev": "minor", "type": "typo", "why": "여는 따옴표 누락, 캠페인명 표기", "fix": "'투카이드의 울프' 캠페인 전체를 트루본 난이도로 완료."}
+{"id": 162, "sev": "minor", "type": "typo", "why": "여는 따옴표 누락, 캠페인명 표기", "fix": "'투카이드의 울프' 추가 메크만을 사용하여 임무 완료."}
+{"id": 163, "sev": "minor", "type": "typo", "why": "여는 따옴표 누락", "fix": "'섬광 폭풍' 임무 전체를 트루본 난이도로 완료."}
+{"id": 164, "sev": "minor", "type": "term", "why": "Remembrance는 클랜 서사시('추상록')인데 '기억할만한'으로 풀어 뜻이 사라짐", "fix": "추상록에 오를 자격"}
+{"id": 177, "sev": "major", "type": "meaning", "why": "'기갑·메크 크기의 참호와 포병 진지'를 배틀 아머·포탑·소형 쉘터로 잘못 번역", "fix": "포병 진지의 지원을 받는 기갑 및 메크 크기의 참호가 보고됨."}
+{"id": 179, "sev": "major", "type": "meaning", "why": "artillery(포병)를 '포탑'으로 번역, '제 제' 중복", "fix": "포레스트 엔드 동쪽 5km 지점에서 제 10군단의 포병대를 발견."}
+{"id": 185, "sev": "major", "type": "meaning", "why": "artillery(포병)를 '포탑'으로 번역", "fix": "제 10군단 포병대 발견"}
+{"id": 188, "sev": "minor", "type": "meaning", "why": "vectoring towards(향해 이동)를 '유도'로 번역", "fix": "생존자는 북쪽의 포조리스투 산맥으로 후퇴, 부르조 방면으로 이동 중."}
+{"id": 189, "sev": "minor", "type": "typo", "why": "'포레스트 앤드' → '포레스트 엔드'", "fix": "칸 나타샤 케렌스키로부터 알파 갤럭시가 포레스트 엔드 도시를 확보했다는 소식이 들어왔습니다."}
+{"id": 196, "sev": "minor", "type": "term", "why": "DropShips를 '수송선'으로 적음", "fix": "컴가드 제 166사단이 가디언과 울프의 주요 보급 드롭쉽을 계속해서 괴롭히고 있습니다."}
+{"id": 197, "sev": "major", "type": "meaning", "why": "Level II는 컴스타의 부대 단위인데 '헬기'로 번역됨", "fix": "다수의 레벨 II가 울프 투하 지점 주변의 방어선을 탐색하는 모습이 포착되었습니다."}
+{"id": 205, "sev": "minor", "type": "style", "why": "'감마 측이 양자 모두에게 사상자를 발생시키며'가 어색해 주체를 알기 어려움", "fix": "감마가 적을 교전 속 후퇴로 몰아넣는 중, 양측 모두 사상자 막대."}
+{"id": 207, "sev": "minor", "type": "term", "why": "Vlad Wolf를 '볼프'로, Wolf Guards를 '울프 가드 연대'로 적음", "fix": "블라드 울프가 이끄는 제11 울프 근위대의 한 스타가 여러 대의 컴가드 레벨 II를 파괴."}
+{"id": 216, "sev": "minor", "type": "term", "why": "Radick은 다른 행에서 '라딕'", "fix": "사칸 가스 라딕, 베타 갤럭시와 델타 갤럭시가 제 위치에 있다고 보고."}
+{"id": 218, "sev": "minor", "type": "meaning", "why": "Observe(감시)를 '지휘'로 번역", "fix": "골든 케식, 스쿠포 봉쇄를 감시"}
+{"id": 225, "sev": "minor", "type": "term", "why": "Com Guard를 '경비대'로 적음", "fix": "감시대 보고 : 컴가드 제 10군단이 경관 고속도로를 따라 이동 중."}
+{"id": 235, "sev": "minor", "type": "meaning", "why": "12th Army를 '사단'으로, theater를 '전지'로 번역", "fix": "컴가드 제 12군단, 울프 클랜의 전장을 향해 이동 개시."}
+{"id": 241, "sev": "major", "type": "meaning", "why": "수리·재무장하는 것은 감마인데 '스쿠포가 수리 및 재무장'으로 번역됨", "fix": "일칸 케렌스키, 감마에게 수리 및 재무장을 하면서 스쿠포를 방어하라고 명령."}
+{"id": 244, "sev": "minor", "type": "meaning", "why": "Refit(재정비)을 '보급'으로 번역", "fix": "감마, 스쿠포에서 재정비 예정."}
+{"id": 246, "sev": "minor", "type": "meaning", "why": "continues(계속)를 '재개'로 번역", "fix": "알파는 경관 고속도로를 따라 계속 전진."}
+{"id": 250, "sev": "minor", "type": "meaning", "why": "Continues(계속)를 '재개'로 번역", "fix": "알파 갤럭시, 진군 계속"}
+{"id": 257, "sev": "minor", "type": "term", "why": "Wolf Guards를 '늑대 근위대'로 적음", "fix": "알파 갤럭시 교전 중. 제 13 울프 근위대를 지원하기 위해 방향 전환 불가."}
+{"id": 259, "sev": "minor", "type": "meaning", "why": "line holds(유지 중)를 '유지할 수 있지만'으로 번역", "fix": "베타의 전선은 버티고 있지만, 전황은 교착 상태에 빠졌다."}
+{"id": 261, "sev": "major", "type": "meaning", "why": "battalion(대대)을 '사단'으로 번역", "fix": "델타, 숨어 있던 측면 공격 대대와 교전 중"}
+{"id": 264, "sev": "minor", "type": "meaning", "why": "fighting integrity(전투 수행 능력)를 '전투 의지'로 번역", "fix": "사상자는 많았지만 전투 수행 능력은 여전히 양호함."}
+{"id": 274, "sev": "minor", "type": "meaning", "why": "일칸 본인이 증원하러 올 때까지인데 '일칸의 지원군'으로 번역", "fix": "베타는 일칸이 증원하러 도착할 때까지 전선 유지."}
+{"id": 282, "sev": "minor", "type": "meaning", "why": "아군의 포위 작전을 준비하라는 뜻인데 '포위 공격할 것에 대비하라'는 방어 명령처럼 읽힘", "fix": "클랜 울프의 부르조 포위 작전을 준비하라."}
+{"id": 297, "sev": "minor", "type": "typo", "why": "메크 앞뒤에 불필요한 따옴표", "fix": "알샤인 전투는 끝났지만, 클랜의 침략은 계속됩니다. 곧 다시 전투에 소집될 것입니다. 병영에 있는 심포드를 사용하여 이전 전투를 다시 살펴보세요. \r\n \r\n당신의 업적을 기리는 의미로, 클랜의 메크 시장을 자유롭게 이용할 수 있으며, 케렌스키가 부족할 때마다 추가로 지급됩니다."}
+{"id": 298, "sev": "minor", "type": "addition", "why": "원문에 없는 '모든'이 들어가 부자연스러움", "fix": "'섬광 폭풍' 캠페인 완료"}
+{"id": 299, "sev": "major", "type": "meaning", "why": "섀시 업그레이드는 해당 배틀메크의 모든 변형에 적용되는데 '모든 배틀메크 변형'으로 번역됨", "fix": "배틀메크는 옴니포드를 사용할 수 없는 맞춤형 변형이 있지만 고정 무기 및 장비가 없고 엔진 등급을 사용자 정의할 수 있는 기능을 포함하여 여러 가지 사용자 정의 옵션의 이점이 있습니다.\r\n\r\n과학 연구실에서 구매한 섀시 업그레이드는 해당 배틀메크의 모든 변형에 적용됩니다."}
+{"id": 301, "sev": "minor", "type": "placeholder", "why": "문단 줄바꿈(\\r\\n\\r\\n)이 빠짐, Loadout·MechLab 표기가 다른 행과 다름", "fix": "옴니메크 섀시를 통해 메크 경험치를 획득하면, 이 인터페이스를 통해 미션 간에 빠르게 교체할 수 있는 대체 로드아웃과 하드포인트 옴니포드 세트를 잠금 해제할 수 있습니다. 잠금 해제된 모든 옴니포드는 메크 연구소에서 사용자 지정 로드아웃 생성에 사용할 수 있습니다. 다양한 위치에 배치된 옴니포드를 조합하여 사용할 수도 있습니다. \r\n\r\n저장된 사용자 지정 로드아웃은 이 화면에 표시되어 다른 로드아웃 간에 쉽게 교체할 수 있습니다."}
+{"id": 320, "sev": "minor", "type": "typo", "why": "'시뮬레이선' 오타", "fix": "시뮬레이션 중단"}
+{"id": 322, "sev": "major", "type": "meaning", "why": "Active 'Mechs(운용 중인 메크)를 '메크 시동'으로 번역", "fix": "운용 중인 메크"}
+{"id": 324, "sev": "minor", "type": "omission", "why": "확인 질문인데 질문 형식이 빠짐", "fix": "연구를 대기열에 추가하시겠습니까?"}
+{"id": 326, "sev": "minor", "type": "omission", "why": "Adjust(조정)가 빠짐", "fix": "할당 기술자 조정"}
+{"id": 327, "sev": "minor", "type": "meaning", "why": "Advanced Mission Parameters를 '제약 미션 목록'으로 번역 (다른 곳은 '고급 임무 매개변수')", "fix": "고급 임무 매개변수"}
+{"id": 328, "sev": "major", "type": "meaning", "why": "조종 스킬이 상승하는데 '경험치에 보너스'로 번역, preference를 '우선순위 설정'으로 번역", "fix": "특화 메크는 특정 메크 섀시나 중량 등급에 대한 메크워리어의 익숙함과 선호를 나타냅니다. 메크워리어가 특화와 일치하는 메크를 조종하면 파일럿 스킬이 보너스 수치만큼 상승합니다. 섀시와 중량 등급 특화가 모두 일치하는 경우 둘 다 적용됩니다."}
+{"id": 364, "sev": "minor", "type": "meaning", "why": "Balance(잔액)를 '보유 재고'로 번역", "fix": "잔액"}
+{"id": 367, "sev": "minor", "type": "meaning", "why": "Engaged는 '작동'인데 '교전 중'으로 번역", "fix": "전술적 일시 정지 작동"}
+{"id": 371, "sev": "minor", "type": "style", "why": "버튼 Accept가 '인정하다'로 어색함", "fix": "수락"}
+{"id": 408, "sev": "minor", "type": "typo", "why": "일본어 가운뎃점(・)이 남아 있음", "fix": "무기·장비 없음 상태로 설치"}
+{"id": 415, "sev": "minor", "type": "meaning", "why": "조작 안내 Navigate(이동)를 '네비게이터'로 번역", "fix": "이동"}
+{"id": 430, "sev": "minor", "type": "style", "why": "'회수 클리어'가 어색함", "fix": "회수 선택 초기화"}
+{"id": 465, "sev": "minor", "type": "meaning", "why": "'폭군들과 폭군들' 중복, birthright(타고난 권리)를 '탄생지'로 번역, 성간 연맹·카스트 용어 불일치", "fix": "인류는 별까지 확장하며 모든 문제를 안고 왔습니다. 수 세기 동안의 망명 생활을 거쳐, 성간 연맹 방위군의 후손들은 클랜이라는 명예로운 전사 사회로 발전했습니다. \r\n\r\n3048년, 새로운 세대의 클랜 스모크 재규어 수련생들이 헌트리스에 도착했습니다. 그들은 재규어 전사 카스트에 합류할 자격이 있음을 증명하고자 했습니다. 재규어는 케렌스키의 클랜 중 가장 강하고, 케렌스키의 모든 후손들을 망명에서 이끌어내고자 하는 원정파의 투사들이었습니다. \r\n\r\n그리고 그들의 타고난 유산인 이너 스피어를 지배하는 독재자와 폭군들에게 복수할 것입니다."}
+{"id": 467, "sev": "minor", "type": "term", "why": "ComStar Primus를 '사령관'으로 번역 (다른 행은 '프리무스')", "fix": "서기 3052년. '소생 작전'이 3년 차에 접어들면서 이너 스피어의 대가문들은 변화에 적응하기 시작했고, 그 결과 클랜들을 상대로 몇 차례 중요한 승리를 거두었다.\r\n\r\n루시엔 전투 이후, 컴스타는 동맹 클랜의 진정한 의도가 테라 정복이라는 사실을 알게 되었다. 테라는 지난 300년간 컴스타의 권력의 중심지였다. 이 소식에 경악했지만 동맹을 완전히 파기할 수는 없었던 컴스타의 프리무스 민도 워털리는 군사 선창자 아나스타시우스 포흐트를 클랜의 일칸 율릭 케렌스키에게 제안을 전달하기 위해 파견했다.\r\n\r\n이 제안은 컴스타와 클랜의 침공 전체의 최종 운명을 결정짓는 중요한 의미를 지닐 수도 있다."}
+{"id": 477, "sev": "minor", "type": "typo", "why": "'회수 됨' 띄어쓰기 오류", "fix": "회수됨"}
+{"id": 486, "sev": "minor", "type": "placeholder", "why": "원문에 없는 줄바꿈이 들어감", "fix": "현재 위치에 장착된 모든 무기와 장비가 제거됩니다. 옴니포드를 교체하시겠습니까?"}
+{"id": 491, "sev": "minor", "type": "placeholder", "why": "원문의 줄바꿈(\\r\\n)이 빠짐", "fix": "이 메크에 있는 모든 무기와 장비가 제거됩니다.\r\n계속하시겠습니까?"}
+{"id": 499, "sev": "minor", "type": "meaning", "why": "Controller Layout을 '컨트롤러 로드아웃'으로 번역", "fix": "컨트롤러 레이아웃"}
+{"id": 501, "sev": "major", "type": "meaning", "why": "원문은 'Cost:'뿐인데 '필요 공적 포인트'로 화폐 종류를 특정함 (불확실)", "fix": "비용:"}
+{"id": 510, "sev": "minor", "type": "omission", "why": "Loadout이 빠져 옴니포드의 이름을 짓는 것으로 읽힘", "fix": "커스텀 옴니포드 로드아웃의 이름 지정"}
+{"id": 531, "sev": "minor", "type": "typo", "why": "마침표 뒤 띄어쓰기 누락", "fix": "트루본 난이도에서는, 메크 워리어로서의 솜씨가 극한까지 시험됩니다. 성공을 거두기 위해서는, 신중하게 계획을 세워, 실행하는 것이 필수입니다."}
+{"id": 541, "sev": "major", "type": "meaning", "why": "free slots(빈 슬롯)를 '무료 슬롯'으로 번역", "fix": "빈 슬롯이 충분하지 않습니다."}
+{"id": 564, "sev": "minor", "type": "meaning", "why": "Level Progress(레벨 진행도)를 '레벨 상승'으로 번역", "fix": "{Currency} 레벨 진행도"}
+{"id": 567, "sev": "minor", "type": "typo", "why": "'/사이클 당'은 '/'와 '당'이 중복", "fix": "{Value}/사이클"}
+{"id": 580, "sev": "minor", "type": "term", "why": "Heat Sink는 용어집상 '히트 싱크'", "fix": "히트 싱크 타입:"}
+{"id": 606, "sev": "minor", "type": "term", "why": "메크 급 Heavy는 '중량'", "fix": "중량"}
+{"id": 607, "sev": "minor", "type": "term", "why": "메크 급 Light는 '경량'", "fix": "경량"}
+{"id": 608, "sev": "minor", "type": "term", "why": "메크 급 Medium은 '중형'", "fix": "중형"}
+{"id": 638, "sev": "minor", "type": "meaning", "why": "N/A(해당 없음)를 '최대 레벨'로 번역 (불확실)", "fix": "해당 없음"}
+{"id": 639, "sev": "minor", "type": "term", "why": "Components(부품)를 '자원'으로 번역", "fix": "부품이 부족합니다."}
+{"id": 658, "sev": "minor", "type": "omission", "why": "Adjust(조정)가 빠짐", "fix": "색상 조정"}
+{"id": 664, "sev": "minor", "type": "typo", "why": "{Name} 뒤 띄어쓰기 누락", "fix": "{Name} 위장 패턴"}
+{"id": 670, "sev": "minor", "type": "term", "why": "Camo Pattern을 '카모 패턴'으로 적음 (다른 행은 '위장 패턴')", "fix": "이 커스텀 위장 패턴을 저장하시겠습니까?"}
+{"id": 677, "sev": "minor", "type": "term", "why": "Affinity를 '숙련도'로 적음 (다른 행은 '특화')", "fix": "파일럿 특화"}
+{"id": 704, "sev": "minor", "type": "meaning", "why": "기술자 remove(철수)를 '삭제'로 번역", "fix": "모든 기술자를 철수시키시겠습니까?"}
+{"id": 728, "sev": "minor", "type": "omission", "why": "Significantly(크게)가 빠짐", "fix": "경고: 톤수가 크게 부족합니다"}
+{"id": 746, "sev": "minor", "type": "meaning", "why": "Selected(선택됨)를 '선택'으로 번역해 Select와 구분 안 됨", "fix": "선택됨"}
+{"id": 747, "sev": "minor", "type": "meaning", "why": "Selected Location(선택한 위치)을 '위치 선택'으로 번역", "fix": "선택한 위치"}
+{"id": 748, "sev": "minor", "type": "meaning", "why": "Selected 'Mech(선택한 메크)를 '메크 선택'으로 번역", "fix": "선택한 메크"}
+{"id": 750, "sev": "minor", "type": "typo", "why": "'메크을' 조사 오류", "fix": "이 메크를 판매하시겠습니까?"}
+{"id": 753, "sev": "minor", "type": "term", "why": "SimPod는 '심포드'", "fix": "심포드"}
+{"id": 773, "sev": "minor", "type": "addition", "why": "원문에 없는 '제한'이 들어감", "fix": "톤수(내림차순)"}
+{"id": 774, "sev": "minor", "type": "addition", "why": "원문에 없는 '제한'이 들어감", "fix": "톤수(오름차순)"}
+{"id": 786, "sev": "minor", "type": "meaning", "why": "사운드트랙 목록의 곡 Title을 '타이틀'로 옮김 (제목)", "fix": "제목"}
+{"id": 792, "sev": "major", "type": "meaning", "why": "'지금 저장해 두고 케렌스키가 충분해지면 적용'인데 저장도 케렌스키가 있어야 하는 것으로 번역, '켈렌스키' 오타", "fix": "이 로드아웃을 저장해 두었다가 케렌스키가 충분해지면 적용할 수 있습니다."}
+{"id": 797, "sev": "minor", "type": "meaning", "why": "Submit(제출·확정)을 '송신'으로 번역", "fix": "제출"}
+{"id": 809, "sev": "minor", "type": "omission", "why": "Taken(받은)이 빠짐", "fix": "받은 피해 합계"}
+{"id": 823, "sev": "minor", "type": "addition", "why": "Unlocks At(해금 조건)에 원문에 없는 '다음 레벨'이 들어감", "fix": "해금 조건"}
+{"id": 825, "sev": "minor", "type": "typo", "why": "띄어쓰기 오류", "fix": "저장되어 있지 않은 모든 진행상황을 잃게 됩니다"}
+{"id": 828, "sev": "minor", "type": "term", "why": "Science Lab을 화면 이름 '과학 연구소'와 다르게 '과학 실험실'로 적음", "fix": "과학 연구소 업그레이드"}
+{"id": 848, "sev": "minor", "type": "term", "why": "Heat Sink를 '냉각기'로 적음 (바로 다음 행은 '히트 싱크')", "fix": "아이언 탈론 히트 싱크"}
+{"id": 853, "sev": "minor", "type": "term", "why": "Turret은 용어집상 '터렛'", "fix": "아이언 탈론 터렛"}
+{"id": 854, "sev": "minor", "type": "term", "why": "'Mech Lab을 '메크 연구실'로 적음 (화면 이름은 '메크 연구소')", "fix": "스타 커맨더,\r\n\r\n{MechChassisName} {HeroName} {MechVariantDesignation} 특별 버전 옴니메크가 귀하의 메크 베이에 도착했습니다.\r\n\r\n\"{HeroSkinName}\" 커스텀 스킨과 {MechVariantDesignation} 옴니포드는 메크 연구소에서 이용할 수 있습니다."}
+{"id": 855, "sev": "major", "type": "omission", "why": "섀시를 마켓에서 잠금 해제해야 인도된다는 문장과 커스텀 스킨·옴니포드 안내가 빠지고 {HeroSkinName} 자리표시자가 없음, Honor Level을 '소유자 레벨'로 번역", "fix": "스타 커맨더,\r\n\r\n명예 레벨 {HonorLevel}에 도달하여 {MechChassisName} {HeroName} {MechVariantDesignation} 특별 버전 옴니메크를 인도받을 수 있게 되었습니다.\r\n\r\n마켓 플레이스에서 {MechChassisName} 섀시를 잠금 해제하면 인도가 진행됩니다. 그때 \"{HeroSkinName}\" 커스텀 스킨과 {MechVariantDesignation} 옴니포드도 메크 연구소에서 이용할 수 있게 됩니다."}
+{"id": 856, "sev": "minor", "type": "meaning", "why": "Requisition(징발·신청)을 '요구사항'으로 번역", "fix": "{MechChassisName} {HeroName} {MechVariantDesignation} 징발"}
+{"id": 859, "sev": "minor", "type": "term", "why": "Arena Mode를 '경기장 모드'로 적음 (메뉴 이름은 '아레나 모드')", "fix": "심포드는 가상 시뮬레이션에서 훈련할 수 있는 곳입니다.\r\n\r\n캠페인에서 임무를 완료하면 심포드에서 사용할 수 있습니다. 연습, 경험치를 위해 임무를 다시 플레이하고 고급 임무 매개변수(AMP)를 완료할 수 있습니다. AMP를 완료하면 추가 XP 보상을 받습니다.\r\n\r\n훈련 시뮬레이션에는 사격장과 전투 아레나가 포함됩니다. 두 곳 모두 메크 로드아웃을 쉽게 테스트할 수 있습니다.\r\n\r\n오르두 모드에서는 당신과 당신의 스타가 끝없는 적의 물결에 맞서 싸웁니다. 캠페인을 진행하면서 이 모드의 더 어려운 버전을 사용할 수 있으며, 더 무거운 메크를 조종할 수 있습니다. 보상을 위해 고급 임무 매개변수를 완료하기 위해 도전하세요.\r\n\r\n아레나 모드에서는 스타메이트와 직접 대결하여 기술을 테스트할 수 있습니다. 각 참가자의 팀을 포함하여 경기 매개변수를 설정할 수 있습니다. 모든 참가자는 관전을 선택할 수 있으며 AI로 교체할 수 있는 옵션이 있습니다. 캠페인을 진행할수록 더 많은 아레나 위치가 잠금 해제됩니다."}
+{"id": 865, "sev": "minor", "type": "typo", "why": "톤 단위 누락, '{Round} 에' 띄어쓰기 오류", "fix": "스타의 총 톤수 {Tons}톤 이하로 라운드 {Round}에 도달"}
+{"id": 866, "sev": "minor", "type": "typo", "why": "Reached를 '도착'으로 적고 띄어쓰기 누락", "fix": "오르두 모드: 라운드 {Round} 도달 & 톤수 <= {Tons}"}
+{"id": 873, "sev": "minor", "type": "omission", "why": "찾아야 할 수 '3개'가 빠짐", "fix": "임무 중 보급품 상자 3개를 모두 찾아내십시오."}
+{"id": 889, "sev": "minor", "type": "meaning", "why": "쿨다운 감소와 추적 성능 향상은 별개 효과인데 쿨다운 감소로 추적이 오르는 것처럼 번역", "fix": "포격 무기의 쿨다운이 감소하고 추적 성능이 상승한다."}
+{"id": 894, "sev": "major", "type": "meaning", "why": "재사용 대기시간이 '증가'한다고 번역되어 효과가 반대, 불필요한 '\\ 문자", "fix": "이 파일럿이 적 메크를 파괴하면 다음 10초 동안 무기 쿨다운과 메크 냉각 성능이 향상된다."}
+{"id": 897, "sev": "minor", "type": "style", "why": "Bulwark를 일본식 '방루'로 번역", "fix": "방벽"}
+{"id": 900, "sev": "major", "type": "meaning", "why": "missile lock 지속시간 증가인데 '록 온 시간 단축'으로 반대 뜻", "fix": "액티브 프로브 범위와 미사일 록 온 지속시간이 증가한다."}
+{"id": 904, "sev": "minor", "type": "meaning", "why": "대상의 시야 밖'에서' 하는 공격인데 '시야 밖으로'라 방향이 틀림", "fix": "타겟의 시야 밖에서 가하는 공격에 대한 피해량 증가"}
+{"id": 907, "sev": "minor", "type": "meaning", "why": "unique weapon(서로 다른 종류의 무기)이 '고유 무기'로 번역되어 특수 무기로 읽힘", "fix": "3톤을 넘는 서로 다른 무기 1종마다 쿨다운 및 열 감소 보너스 발생"}
+{"id": 933, "sev": "minor", "type": "omission", "why": "XP(경험치)가 빠짐", "fix": "파일럿 경험치 스킬"}

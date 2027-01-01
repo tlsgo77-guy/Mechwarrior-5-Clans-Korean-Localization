@@ -1,0 +1,17 @@
+{"id": 16150, "verdict": "replace", "ko": "수신, 전진 중.", "why": "무전 응답 Copy는 '알겠다/수신'인데 '양호'(상태가 좋음)로 옮김"}
+{"id": 16151, "verdict": "replace", "ko": "수신, 접근 중.", "why": "Copy를 '양호'로 오역"}
+{"id": 16152, "verdict": "replace", "ko": "수신, 자유 교전!", "why": "Copy를 '양호'로 오역"}
+{"id": 16153, "verdict": "replace", "ko": "수신, 사격 중지.", "why": "Copy를 '양호'로 오역"}
+{"id": 16154, "verdict": "replace", "ko": "수신, 사격 보류.", "why": "Copy를 '양호'로 오역"}
+{"id": 16155, "verdict": "replace", "ko": "수신, 이동합니다!", "why": "Copy를 '양호'로 오역"}
+{"id": 16156, "verdict": "replace", "ko": "수신, 좌표로 이동 중.", "why": "Copy를 '양호'로 오역"}
+{"id": 16157, "verdict": "replace", "ko": "수신, 목표 조준 중.", "why": "Copy를 '양호'로 오역"}
+{"id": 16158, "verdict": "replace", "ko": "수신, 명령 접수.", "why": "Copy를 '양호'로 오역"}
+{"id": 16159, "verdict": "replace", "ko": "수신, 재집결 중.", "why": "Copy를 '양호'로 오역"}
+{"id": 16160, "verdict": "replace", "ko": "수신, 위치 이동 중.", "why": "Copy를 '양호'로 오역"}
+{"id": 16161, "verdict": "replace", "ko": "수신, 재배치 중.", "why": "Copy를 '양호'로 오역"}
+{"id": 16162, "verdict": "replace", "ko": "알겠습니다, 스타 커맨더.", "why": "Copy를 '양호'로 오역 (상급자에게 '양호, 스타 커맨더'는 뜻이 통하지 않음)"}
+{"id": 16163, "verdict": "replace", "ko": "수신, 이동 중입니다.", "why": "Copy를 '양호'로 오역"}
+{"id": 16164, "verdict": "replace", "ko": "수신.", "why": "Copy를 '양호'로 오역 (기존 번역표의 'Copy.' 행도 '양호.'이므로 함께 맞출 필요가 있음)"}
+{"id": 16166, "verdict": "replace", "ko": "수신. 이동 중입니다.", "why": "Copy를 '양호'로 오역"}
+{"summary": true, "read": 562, "flagged": 16}

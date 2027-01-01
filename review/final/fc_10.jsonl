@@ -1,0 +1,13 @@
+{"id": 5533, "verdict": "replace", "sev": "minor", "ko": "나 좀 엄호해 줘, 친구들.", "why": "부르는 말 앞에 쉼표 대신 마침표가 찍혀 문장이 끊김"}
+{"id": 5641, "verdict": "replace", "sev": "minor", "ko": "좋아. 문을 열어라 코발트. 슈라우드 대장이 곧 해당 장소에 도착할 것이다.", "why": "Shroud Actual 은 다른 행에서 모두 '슈라우드 대장'인데 '대장'이 빠짐"}
+{"id": 5662, "verdict": "replace", "sev": "minor", "ko": "좋아, 슈라우드 하나, 전진해도 좋다.", "why": "한 행에서 반말('좋아')과 존댓말('없습니다')이 섞임. move up 은 전진"}
+{"id": 5675, "verdict": "replace", "sev": "minor", "ko": "좋아, 스캐너를 사용하여 액세스 포트를 찾아라.", "why": "'엑세스'는 '액세스'의 오타"}
+{"id": 5774, "verdict": "replace", "sev": "minor", "ko": "포병 제어 타워 해킹", "why": "ARTILLERY 는 터렛(포탑)이 아니라 포병. 같은 'ARTILLERY CONTROL TOWER' 행은 '포병 제어 타워'"}
+{"id": 5804, "verdict": "replace", "sev": "minor", "ko": "예, 그렇긴 합니다만, 저건 용기병대의 마크예요! 그들이 여기 있습니다!", "why": "'마크에요'는 '마크예요'의 맞춤법 오류"}
+{"id": 5807, "verdict": "replace", "sev": "minor", "ko": "네. 그는 코디네이터 타카시 쿠리타의 손자이며 아버지 테오도르에 이은 연맹 계승 서열 2위입니다.", "why": "the Combine 은 '연합'이 아니라 '연맹'(용어집). '계승자 2위 상속권자'는 뜻이 겹쳐 어색함"}
+{"id": 5858, "verdict": "replace", "sev": "minor", "ko": "탈출해야겠어!", "why": "느낌표가 두 번 찍힌 오타(원문은 하나)"}
+{"id": 5926, "verdict": "replace", "sev": "minor", "ko": "HDR 밝기(니트)", "why": "단위 (nits)가 빠짐"}
+{"id": 5960, "verdict": "replace", "sev": "major", "ko": "그는... 그는 커체블에서 후퇴했습니다.", "why": "fell back 은 '후퇴했다'인데 '전사했습니다'로 옮겨 뜻이 완전히 달라짐"}
+{"id": 6027, "verdict": "replace", "sev": "minor", "ko": "야! 그 차량에서 떨어져! 멈춰! 이 개새끼들! 인드라를 향해 돌진하고 있어… 사격 중지! 사격 중지! 내가 너희에게 교전하라고 허가한 게 아니야!", "why": "문장 끝의 욕설 '이 새끼들아'는 원문에 없는 내용"}
+{"id": 6048, "verdict": "replace", "sev": "minor", "ko": "고관절", "why": "메크 부위 이름(Hand Actuator, Shoulder 등과 같은 목록)인 Hip 은 신체의 '엉덩이'가 아니라 고관절"}
+{"summary": true, "read": 621, "flagged": 12}

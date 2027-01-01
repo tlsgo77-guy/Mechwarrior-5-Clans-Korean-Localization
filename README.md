@@ -16,6 +16,21 @@
 <!-- #### 모든 수정사항은 [여기](./version_history.md) 에서 확인이 가능합니다. -->
 
 
+## 이 포크에서 바뀐 것 (번역 검수본)
+
+원본([angel606k/Mechwarrior-5-Clans-Korean-Localization](https://github.com/angel606k/Mechwarrior-5-Clans-Korean-Localization))의 번역표 25,209행을 게임의 영어 원문과 대조해 고친 판입니다.
+
+- 기존 번역 17,939행 중 3,619행의 문장을 고쳤습니다 (오역, 빠진 내용, 오탈자, 용어 표기, 일괄 치환 사고로 깨진 문장).
+- 번역이 없어 영어로 나오던 행 중 6,342행을 새로 번역했습니다. 부호·약어·개발용 문자열 등은 영어로 두었습니다.
+- 고친 뒤의 표 전체를 한 번 더 읽어(3차 검수) 남은 오역과 표기 불일치를 고쳤습니다.
+- 같은 이름이 여러 표기로 적힌 것을 다수 표기로 통일했습니다 (메크워리어, 클랜 ○○, 호출 부호 하나/둘/셋, 항성 합중국, 루시엔 장갑 공업 등).
+- 글꼴 pak 과 적용 방법은 원본과 같습니다. 수정본은 [`Build/Mechwarrior_5_Clans_Korean_Localization.zip`](./Build/Mechwarrior_5_Clans_Korean_Localization.zip) 입니다.
+
+**한계:** 검수와 번역은 모두 AI 가 했고 사람이 한 줄씩 확인하지 않았습니다. 게임을 설치하지 않은 상태에서 한 작업이라 화면에서 확인한 것도 없습니다.
+무엇을 어떻게 했고 무엇을 확인하지 못했는지는 [`review/README.md`](./review/README.md) 에 있습니다.
+
+번역표는 `translation/` 의 글자 파일에서 `python tools/build.py` 로 다시 만들 수 있습니다.
+
 ## ※멕워리어5 클랜 한글패치 참여방법
 ### [멕워리어 5 - 클랜 한글 번역 시트](https://docs.google.com/spreadsheets/d/1AoHF1gcY2FjVotVW_V6Uytf4zo-XGO7SFd5NrAFoggg/edit?usp=sharing)
 ### 디스코드: https://discord.gg/c5MeTpQ8D6 에 접속하셔서 확인 부탁드립니다!

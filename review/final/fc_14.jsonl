@@ -1,0 +1,34 @@
+{"id": 7768, "verdict": "unsure", "sev": "minor", "why": "원문은 'our ‘Mech assets'(우리 메크 자산)인데 '노획 메크 기체'로 옮겼음. 'our'가 빠지고 '노획'이 들어갔으나, 어떤 상황의 보고인지 몰라 확정할 수 없음"}
+{"id": 7784, "verdict": "replace", "sev": "minor", "ko": "빌어먹을! 스타 커맨더! 이너 스피어 전체에서 그런 종류의 메크를 정기적으로 배치하는 곳은 단 하나뿐입니다... 울프 용기병대예요!", "why": "맞춤법: '용기병대에요' → '용기병대예요'"}
+{"id": 7810, "verdict": "unsure", "sev": "minor", "why": "'Latest Star'를 '마지막 사용 메크'로 옮김. Star는 부대 단위(스타)라서 '최근 스타'일 가능성이 높으나 화면 문맥이 필요함"}
+{"id": 7874, "verdict": "replace", "sev": "major", "ko": "레오 샤워스,", "why": "원문은 이름 'Leo Showers,'뿐인데 '일칸도 있으시다.'라는 다른 문장이 들어감. 앞 행 '사망자 명단에는 우리의 일칸,'에 이어지는 조각이면 뜻이 반대로 읽힘"}
+{"id": 7905, "verdict": "replace", "sev": "minor", "ko": "이번에는 네 말이 맞는지 보자.", "why": "'Let us see if you are right'는 '맞는지 보자'인데 '맞을지도'로 옮겨 어조가 달라짐"}
+{"id": 7928, "verdict": "replace", "sev": "minor", "ko": "리암의 직감이 맞아떨어져, 그는 방첩대의 거처를 찾아내기 위한 계획을 제안한다.", "why": "용어집과 다른 표기: ISF는 '방첩대'('내무'는 원문에 없음)"}
+{"id": 7939, "verdict": "replace", "sev": "minor", "ko": "생명선 하나, 여기는 들개입니다. 요청된 위치로 접근 중입니다. 여러 대의 메크가 합류합니다.", "why": "단위 오류: 메크를 '여러 개'가 아니라 '여러 대'"}
+{"id": 7957, "verdict": "replace", "sev": "minor", "ko": "또 수작을 부리는 모양입니다.", "why": "'Likely playing more games'는 '또 장난(수작)을 치는 것 같다'는 뜻인데 '놀이가 한바탕 이어지겠군요'는 뜻이 통하지 않음"}
+{"id": 7987, "verdict": "replace", "sev": "minor", "ko": "게이트 제어탑에 대한 액세스 코드를 찾아라.", "why": "오자: '엑세스' → '액세스'"}
+{"id": 8040, "verdict": "replace", "sev": "minor", "ko": "깔끔하게 쏴서 놈들을 제거하라!", "why": "'take them out'을 '배제하라'로 옮긴 일본어식 표현이라 뜻이 어색함"}
+{"id": 8053, "verdict": "replace", "sev": "minor", "ko": "구스타프의 정보가 완전히 빗나간 건 아니었군... 여기는 본거지로서 사용되고 있었다… 3개월 전까지는.", "why": "'not entirely off'는 '완전히 틀리지는 않았다'인데 '틀리지 않았군'으로 옮김. 말줄임표 앞 공백도 있음"}
+{"id": 8090, "verdict": "replace", "sev": "minor", "ko": "잘 들립니다, 스타 캡틴!", "why": "무전 응답 'Loud and clear'(잘 들린다)를 '좋습니다'로 옮김"}
+{"id": 8146, "verdict": "replace", "sev": "minor", "ko": "그 자유 태생 놈은 손쉽게 해치웠다! ", "why": "'Made easy work of that freebirth'는 그 적을 쉽게 처치했다는 완료의 뜻인데 일반론('손 쉬운 상대다')으로 옮겼고 '손쉬운' 띄어쓰기도 틀림"}
+{"id": 8191, "verdict": "replace", "sev": "minor", "ko": "마켓 품목이 잠금 해제되었습니다", "why": "원문은 'Market Items'(상점 품목)인데 '마켓 플레이스'(상점 자체)가 해제된 것으로 옮김"}
+{"id": 8192, "verdict": "replace", "sev": "minor", "ko": "유효 타겟으로 표시한다. 이런 열등한 스피어로이드 무기는 우리에게 쓸모가 없다.", "why": "'Marking it down'은 화자가 표시하는 것인데 명령('표시해라')으로 옮겼고, 뒷문장도 '무기 등 ... 없어 보이는군'으로 어색하고 추측형이 됨"}
+{"id": 8193, "verdict": "replace", "sev": "minor", "ko": "게이트를 마킹하고 있다, 스타 커맨더 로케이... 대기하라. ", "why": "'Standby'는 '대기하라'이며 '사격'은 원문에 없음"}
+{"id": 8222, "verdict": "replace", "sev": "minor", "ko": "케렌스키가 너의 영광스러운 출세를 지켜봐주길 바란다, 키트 제이든.", "why": "호칭 앞 문장 부호 오류(마침표 → 쉼표)"}
+{"id": 8279, "verdict": "replace", "sev": "minor", "ko": "MDD-RV 중앙 몸통", "why": "다른 MDD 변형은 부호 그대로(MDD-A 등)인데 RV만 '매드 독 RV형'으로 표기가 다름"}
+{"id": 8280, "verdict": "replace", "sev": "minor", "ko": "MDD-RV 머리", "why": "다른 MDD 변형과 표기 불일치('매드 독 RV형')"}
+{"id": 8281, "verdict": "replace", "sev": "minor", "ko": "MDD-RV 왼쪽 팔", "why": "다른 MDD 변형과 표기 불일치('매드 독 RV형')"}
+{"id": 8282, "verdict": "replace", "sev": "minor", "ko": "MDD-RV 왼쪽 다리", "why": "다른 MDD 변형과 표기 불일치('매드 독 RV형')"}
+{"id": 8283, "verdict": "replace", "sev": "minor", "ko": "MDD-RV 왼쪽 몸통", "why": "다른 MDD 변형과 표기 불일치('매드 독 RV형')"}
+{"id": 8284, "verdict": "replace", "sev": "minor", "ko": "MDD-RV 옴니포드 세트", "why": "다른 MDD 변형과 표기 불일치('매드 독 RV형')"}
+{"id": 8285, "verdict": "replace", "sev": "minor", "ko": "MDD-RV 오른쪽 팔", "why": "다른 MDD 변형과 표기 불일치('매드 독 RV형')"}
+{"id": 8286, "verdict": "replace", "sev": "minor", "ko": "MDD-RV 오른쪽 다리", "why": "다른 MDD 변형과 표기 불일치('매드 독 RV형')"}
+{"id": 8287, "verdict": "replace", "sev": "minor", "ko": "MDD-RVE 오른쪽 몸통", "why": "원문 부호는 MDD-RVE인데 '매드 독 RV형'으로 옮겨 부호가 다르고 다른 MDD 변형과 표기도 불일치"}
+{"id": 8322, "verdict": "replace", "sev": "minor", "ko": "중형 레이저 + 대구경 레이저 x2", "why": "'Large Lasers'는 다른 행에서 '대구경 레이저'"}
+{"id": 8345, "verdict": "replace", "sev": "minor", "ko": "미아, 그만 해! 유이치는 우리와 함께할 자격을 얻었어!", "why": "'earned his place with us'는 함께할 자격을 얻었다는 뜻인데 원문에 없는 '클랜 전사'라고 단정함"}
+{"id": 8390, "verdict": "replace", "sev": "minor", "ko": "쿠리타 미노루와 드라코니스 연맹의 사무라이 ", "why": "원문은 명사구(제목)인데 '사무라이들은'으로 옮겨 문장이 중간에 끊긴 것처럼 보임"}
+{"id": 7857, "verdict": "replace", "sev": "minor", "ko": "헬멧은 두고 가!", "why": "'두고 가고!'는 문장이 끊긴 것처럼 보이는 오류"}
+{"id": 7872, "verdict": "replace", "sev": "minor", "ko": "법적 고지", "why": "메뉴의 'Legal'은 법적 고지이며 '법적 계약'은 뜻이 다름"}
+{"id": 7896, "verdict": "replace", "sev": "minor", "ko": "브레이커, 계속 놈들을 압박해라! ", "why": "'keep squeezing them'은 계속 압박하라는 뜻인데 '적의 수를 줄여라'로 옮김"}
+{"id": 8311, "verdict": "replace", "sev": "minor", "ko": "메크워리어 제이든: 노바 캣을 막아야 한다. 켈 하운드와 용기병대가 그들을 좁은 계곡으로 몰아넣을 것이고, 우리는 그곳을 킬 박스로 사용할 것이다. 너희 스타는 와세다 언덕의 작은 마을 외곽에 배치될 것이다. 그들은 용병 부대를 예상하지 못할 것이므로, 우리가 그들의 허를 찌를 수 있다. 이 고양이들이 불길을 들여다보고 우리의 접근을 알아채지 않았기를 바랄 뿐이다. 행운을 빈다.  ", "why": "'바라건대 ... 바랄 뿐이다' 중복과 '접근이 알려지지 않았기를'의 비문, '용병 부대를 기대하지'의 오역(expect=예상)"}
+{"summary": true, "read": 658, "flagged": 33}

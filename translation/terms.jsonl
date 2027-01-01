@@ -1,0 +1,85 @@
+{"en": "MechWarrior", "from": ["메크 워리어", "맥워리어", "멕워리어", "멕 워리어"], "to": "메크워리어", "why": "다수 표기(98:54)와 용어집"}
+{"en": "BattleMech|Mech", "from": ["배틀 메크", "배틀멕", "배틀 멕"], "to": "배틀메크", "why": "다수 표기(149:13)"}
+{"en": "Star League", "from": ["성간연맹", "성간 연대", "스타 리그"], "to": "성간 연맹", "why": "다수 표기(154:8)"}
+{"en": "Inner Sphere", "from": ["이너스피어"], "to": "이너 스피어", "why": "다수 표기(168:7)"}
+{"en": "free ?b(orn|irth)", "from": ["자유태생"], "to": "자유 태생", "why": "다수 표기(195:4)"}
+{"en": "Elemental", "from": ["엘레멘탈"], "to": "엘리멘탈", "why": "다수 표기(169:3)"}
+{"en": "Com ?Guard", "from": ["컴 가드"], "to": "컴가드", "why": "다수 표기(207:8)"}
+{"en": "DropShip", "from": ["드롭십", "드랍쉽", "수송선", "강하선"], "to": "드롭쉽", "why": "다수 표기(216:7)"}
+{"en": "WarShip", "from": ["군함"], "to": "전함", "why": "다수 표기(30:2)와 용어집"}
+{"en": "Jump ?Jet", "from": ["점프젯", "점프 제트"], "to": "점프 젯", "why": "다수 표기(38:7)"}
+{"en": "Auto ?cannon", "from": ["오토 캐논"], "to": "오토캐논", "why": "다수 표기(64:26)"}
+{"en": "Star ?mate", "from": ["스타메이트"], "to": "스타 메이트", "why": "다수 표기(29:14)"}
+{"en": "Star Commander", "from": ["스타커맨더"], "to": "스타 커맨더", "why": "다수 표기(454:3)"}
+{"en": "Dragoon", "from": ["용기병단"], "to": "용기병대", "why": "다수 표기(83:5)"}
+{"en": "cockpit", "from": ["조종석"], "to": "콕핏", "why": "다수 표기(56:17)"}
+{"en": "turret", "from": ["포탑"], "to": "터렛", "why": "다수 표기(132:18)"}
+{"en": "torso", "from": ["동체"], "to": "몸통", "why": "다수 표기(602:8)"}
+{"en": "mission", "from": ["미션"], "to": "임무", "why": "다수 표기(178:18)"}
+{"en": "LAW\\b|Luthien Armor", "from": ["루시엔 장갑 공장", "루시엔 장갑 공방", "루시엔 아머 워크스", "루시엔 공업사"], "to": "루시엔 장갑 공업", "why": "Luthien Armor Works 는 회사 이름, 표기를 하나로"}
+{"en": "Ebon Jaguar", "from": ["에본 재규어"], "to": "에번 재규어", "why": "다수 표기(15:1)"}
+{"en": "Amphigean", "from": ["앰피지언"], "to": "앰피지안", "why": "다수 표기(41:2)"}
+{"en": "Federated Sun", "from": ["태양연방", "태양연맹", "태양 연방", "연방 태양"], "to": "항성 합중국", "why": "다수 표기(14:8)"}
+{"en": "isorla", "from": ["이솔라"], "to": "아이솔라", "why": "다수 표기(3:1)"}
+{"en": "Keshik", "from": ["케시크"], "to": "케식", "why": "다수 표기(37:1)"}
+{"en": "Mech ?Lab", "from": ["메크랩", "메크 랩"], "to": "메크 연구소", "why": "다수 표기(11:4)"}
+{"en": "battle armor", "from": ["전투 아머", "배틀아머"], "to": "배틀 아머", "why": "다수 표기(27:18)"}
+{"en": "Ourse", "from": ["오어스", "아우어스"], "to": "우르스", "why": "다수 표기"}
+{"en": "Havenbrook", "from": ["헤이븐브룩"], "to": "헤븐브룩", "why": "다수 표기(8:1)"}
+{"en": "Shadow Cat", "from": ["쉐도우 캣"], "to": "섀도우 캣", "why": "다수 표기(3:1)"}
+{"en": "Shadow Hawk", "from": ["쉐도우 호크"], "to": "섀도우 호크", "why": "다수 표기(18:1)"}
+{"en": "Storm ?crow", "from": ["스톰 크로우"], "to": "스톰크로우", "why": "영어가 한 낱말, 2:2"}
+{"en": "Summoner", "from": ["서모너"], "to": "서머너", "why": "영어 발음"}
+{"en": "Hellbringer", "from": ["헬 브링어"], "to": "헬브링어", "why": "다수 표기(5:1)"}
+{"en": "Executioner", "from": ["익스큐저너"], "to": "익스큐셔너", "why": "영어 발음"}
+{"en": "Timber ?wolf", "from": ["팀버울프"], "to": "팀버 울프", "why": "다수 표기(12:1)"}
+{"en": "Kit Fox|KFX", "from": ["킷 폭스"], "to": "키트 폭스", "why": "다수 표기(27:3). 부위 이름 27행이 키트 폭스"}
+{"en": "Lacerator", "from": ["라셀레이터"], "to": "래서레이터", "why": "영어 발음"}
+{"en": "\\bXP\\b", "from": ["XP"], "to": "경험치", "why": "다수 표기(58:20)"}
+{"en": "San Tropez", "from": ["산 트로페즈", "산트로페"], "to": "산 트로페", "why": "다수 표기(11:7)"}
+{"en": "Light Assault|ALAG", "from": ["경 강습 부대", "경 강습 그룹"], "to": "경 강습대", "why": "다수 표기(36:15)"}
+{"en": "Lyran Commonwealth", "from": ["라이라 연방", "라이란 공화국"], "to": "라이란 연방", "why": "다수 표기"}
+{"en": "Capellan", "from": ["카펠란"], "to": "카펠라", "why": "다수 표기(22:4)"}
+{"en": "Turtle Bay", "from": ["터틀베이"], "to": "터틀 베이", "why": "다수 표기(56:3)"}
+{"en": "Granite", "from": ["그래닛", "그래니트"], "to": "그라나이트", "why": "다수 표기(11:4)"}
+{"en": "heavy hitter", "from": ["4번 타자", "4번타자"], "to": "주력 기체", "why": "heavy hitters: 야구 비유를 뜻으로"}
+{"en": "Clan Smoke Jaguar", "from": ["스모크 재규어 클랜"], "to": "클랜 스모크 재규어", "why": "용어집: 클랜 이름은 '클랜 ○○'"}
+{"en": "Clan Ghost Bear", "from": ["고스트 베어 클랜"], "to": "클랜 고스트 베어", "why": "용어집: 클랜 이름은 '클랜 ○○' (14:14)"}
+{"en": "Clan Nova Cat", "from": ["노바 캣 클랜"], "to": "클랜 노바 캣", "why": "용어집: 클랜 이름은 '클랜 ○○'"}
+{"en": "Clan Jade Falcon", "from": ["제이드 팰컨 클랜"], "to": "클랜 제이드 팰컨", "why": "용어집: 클랜 이름은 '클랜 ○○'"}
+{"en": "Clan Diamond Shark", "from": ["다이아몬드 샤크 클랜"], "to": "클랜 다이아몬드 샤크", "why": "용어집: 클랜 이름은 '클랜 ○○'"}
+{"en": "Clan Wolf", "from": ["울프 클랜"], "to": "클랜 울프", "why": "용어집: 클랜 이름은 '클랜 ○○'"}
+{"en": "Cobalt One\\b", "from": ["코발트 원"], "to": "코발트 하나", "why": "호출 부호 One 은 하나(237:131), Two 이후는 모두 둘/셋/넷/다섯"}
+{"en": "Jaguar One\\b", "from": ["재규어 원"], "to": "재규어 하나", "why": "호출 부호 One 은 하나(237:131), Two 이후는 모두 둘/셋/넷/다섯"}
+{"en": "Silver One\\b", "from": ["실버 원"], "to": "실버 하나", "why": "호출 부호 One 은 하나(237:131), Two 이후는 모두 둘/셋/넷/다섯"}
+{"en": "Breaker One\\b", "from": ["브레이커 원"], "to": "브레이커 하나", "why": "호출 부호 One 은 하나(237:131), Two 이후는 모두 둘/셋/넷/다섯"}
+{"en": "Hawk One\\b", "from": ["호크 원"], "to": "호크 하나", "why": "호출 부호 One 은 하나(237:131), Two 이후는 모두 둘/셋/넷/다섯"}
+{"en": "Shroud One\\b", "from": ["슈라우드 원"], "to": "슈라우드 하나", "why": "호출 부호 One 은 하나(237:131), Two 이후는 모두 둘/셋/넷/다섯"}
+{"en": "Granite One\\b", "from": ["그라나이트 원"], "to": "그라나이트 하나", "why": "호출 부호 One 은 하나(237:131), Two 이후는 모두 둘/셋/넷/다섯"}
+{"en": "Granite One\\b", "from": ["그래닛 원"], "to": "그라나이트 하나", "why": "호출 부호 One 은 하나(237:131), Two 이후는 모두 둘/셋/넷/다섯"}
+{"en": "Topaz One\\b", "from": ["토파즈 원"], "to": "토파즈 하나", "why": "호출 부호 One 은 하나(237:131), Two 이후는 모두 둘/셋/넷/다섯"}
+{"en": "Axe? One\\b", "from": ["액스 원"], "to": "액스 하나", "why": "호출 부호 One 은 하나(237:131), Two 이후는 모두 둘/셋/넷/다섯"}
+{"en": "Raven One\\b", "from": ["레이븐 원"], "to": "레이븐 하나", "why": "호출 부호 One 은 하나(237:131), Two 이후는 모두 둘/셋/넷/다섯"}
+{"en": "", "from": ["거에요"], "to": "거예요", "why": "맞춤법"}
+{"en": "", "from": ["수 밖에"], "to": "수밖에", "why": "맞춤법 (밖에는 조사)"}
+{"en": "", "from": ["안돼"], "to": "안 돼", "why": "맞춤법 (금지·부정의 '안 돼')"}
+{"en": "Succession War", "from": ["계승권 전쟁"], "to": "계승 전쟁", "why": "다수 표기(91:11)"}
+{"en": "Shadow Hawk", "from": ["섀도우호크", "쉐도우호크"], "to": "섀도우 호크", "why": "다수 표기(18:7)"}
+{"en": "Lyran", "from": ["라일라"], "to": "라이란", "why": "다수 표기(18:3)"}
+{"en": "Capellan Confederation", "from": ["카펠라 대연방국", "카펠라 연방국", "카펠라 연방"], "to": "카펠라 대연방", "why": "표기를 하나로(대연방 6, 대연방국 7, 연방국 2, 연방 1)"}
+{"en": "Free Worlds League", "from": ["자유 세계 동맹", "자유 세계 연맹"], "to": "자유 행성 연맹", "why": "다수 표기(6:4)"}
+{"en": "Kell Hounds", "from": ["켈하운드"], "to": "켈 하운드", "why": "다수 표기(18:1)"}
+{"en": "Wolf Spiders", "from": ["늑대 거미", "울프 스파이더"], "to": "늑대거미", "why": "다수 표기(41:2)"}
+{"en": "warden beliefs", "from": ["감시자로서의"], "to": "감시파로서의", "why": "Warden 은 여기서 정파 이름(감시파)"}
+{"en": "\\bOZ\\b", "from": ["작전 지역", "작전지역", "점령 구역"], "to": "점령 지역", "why": "OZ = Occupation Zone(점령 지역). 3차 검수 지적"}
+{"en": "\\bLZ\\b", "from": ["착륙지점", "작전 지역"], "to": "착륙 지점", "why": "LZ = 착륙 지점(다수 표기 51행). 띄어쓰기와 잘못 옮긴 행을 맞춤"}
+{"en": "unguided", "from": ["무 유도"], "to": "무유도", "why": "접두사 '무-'는 붙여 씀. 3차 검수 지적"}
+{"en": "SOKOL", "from": ["SOKOL"], "to": "소콜", "why": "다수 표기(35:3)"}
+{"en": "battle ?grid", "from": ["배틀 그리드", "배틀그리드"], "to": "전술 지도", "why": "다수 표기(5:3), 설정·조작 화면의 표기"}
+{"en": "Large Lasers", "from": ["대구경 레이저"], "to": "대형 레이저", "why": "다수 표기(9:3)"}
+{"en": "preset", "from": ["사전 설정"], "to": "프리셋", "why": "다수 표기(14:7)"}
+{"en": "Smoke 'em out|until all threats|has been dealt with|Rid the battlefield|Scouting patrol eliminated|remove that target from the field", "from": ["배제"], "to": "제거", "why": "적을 없앤다는 뜻의 일본어식 '배제'. 3차 검수 지적"}
+{"en": "this OZ was lightly", "from": ["교전 지역"], "to": "점령 지역", "why": "OZ = Occupation Zone(점령 지역)"}
+{"en": "Repair Bay", "from": ["리페어 베이", "수리 격납고"], "to": "수리 베이", "why": "다수 표기(8:2). 3차 검수 지적"}
+{"en": "Killers", "from": ["킬러들", "킬러"], "to": "킬러즈", "why": "해적 집단 이름의 다수 표기(65행). 3차 검수 지적"}
+{"en": "Though initially carrying a blistering array", "from": ["'메크"], "to": "메크", "why": "영어 'Mech 의 생략 부호가 따옴표로 남은 것"}

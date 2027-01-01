@@ -1,0 +1,26 @@
+{"id": 4920, "verdict": "replace", "sev": "minor", "ko": "집결지에서 벗어나라.", "why": "assembly area 는 '조립 구역'이 아니라 집결지. 다른 행(Move to the assembly area 등)도 '집결지'"}
+{"id": 4950, "verdict": "replace", "sev": "minor", "ko": "정신 차리십시오!", "why": "Eyes up! 은 경계하라는 말인데 '위쪽입니다'로 옮겨 방향 보고처럼 읽힘"}
+{"id": 4951, "verdict": "replace", "sev": "major", "ko": "정신 차리고, 사선을 계속 확인해라!", "why": "원문에 없는 '가젤의'가 들어감"}
+{"id": 4959, "verdict": "replace", "sev": "minor", "ko": "정신차려, 키트 커맨더가 오신다.", "why": "문장 끝 마침표 누락"}
+{"id": 4966, "verdict": "replace", "sev": "minor", "ko": "에즈라의 일은 제 책임입니다. 저희 스타만으로도 놈을 충분히 처리할 수 있습니다.", "why": "My Star(저희 스타)가 빠지고, '처리할 수 있는 능력이 남아 있습니다'는 원문에 없는 '남아 있다'는 뜻이 됨. '저희들 만'도 오표기"}
+{"id": 4967, "verdict": "replace", "sev": "minor", "ko": "에즈라의 일은 제 책임입니다. 저희 스타만으로도 놈을 충분히 처리할 수 있습니다.", "why": "4966 과 같음"}
+{"id": 4969, "verdict": "replace", "sev": "minor", "ko": "에즈라는 본즈맨을 잡아들인다. 한편, 컴스타로부터 수수께끼의 사자가 도착하는데...", "why": "말줄임표가 마침표 두 개로 깨짐"}
+{"id": 5056, "verdict": "replace", "sev": "minor", "ko": "류가와 기지까지 돌파한 뒤 잠입하라.", "why": "'기지를 돌파한 후 잠입'은 말이 맞지 않음. 기지까지 뚫고 가서 잠입하라는 뜻"}
+{"id": 5058, "verdict": "replace", "sev": "minor", "ko": "전 공중 부대, 최대한 하늘을 깨끗하게 정리해라! ", "why": "'정리해 줘라'는 어색한 비문"}
+{"id": 5066, "verdict": "replace", "sev": "minor", "ko": "더러운 겁쟁이 놈!", "why": "원문은 단수(coward)인데 '놈들'"}
+{"id": 5067, "verdict": "replace", "sev": "minor", "ko": "더러운 겁쟁이 놈!", "why": "원문은 단수(coward)인데 '놈들'"}
+{"id": 5089, "verdict": "replace", "sev": "minor", "ko": "다음 포대를 찾아내라.", "why": "array of artillery guns 는 포대. '포격선'은 뜻이 통하지 않음"}
+{"id": 5099, "verdict": "replace", "sev": "major", "ko": "하나 끝장냈다!", "why": "처치 보고(Finished one off)를 '끝내버려!'라는 명령으로 옮김"}
+{"id": 5100, "verdict": "replace", "sev": "major", "ko": "저 자식은 끝장냈다!", "why": "처치 보고(Finished that one off)를 '끝내버려'라는 명령으로 옮김"}
+{"id": 5125, "verdict": "replace", "sev": "minor", "ko": "성간 연맹용 기체로서 2633년에 처음으로 홀리스 공업에 의해 생산된 기체가 바로 배틀마스터이며, 당시를 상징하는 기체 중 하나입니다. 그 혈통 덕분에 여러 랜스를 통째로 막아낸 것부터 여러 전초기지를 혼자서 파괴한 것까지 작전 기록에 대한 많은 이야기가 전해집니다. 유서 깊은 과거를 가진 다재다능한 강타자로서 배틀마스터는 최고의 강습 메크로 간주되며 전장에서 무시무시한 힘을 발휘합니다.", "why": "Hollis 를 '호리스'(일본어식 음차)로 적음"}
+{"id": 5142, "verdict": "replace", "sev": "minor", "ko": "거의 100명 가운데 고작 다섯.", "why": "nearly a hundred 는 100명에 조금 못 미침. '100여 명'은 100명이 넘는다는 뜻"}
+{"id": 5253, "verdict": "replace", "sev": "minor", "ko": "이 등신들아! 근접 센서를 건드렸잖아!", "why": "Fools 는 복수인데 '등신아'"}
+{"id": 5319, "verdict": "replace", "sev": "minor", "ko": "자유 태생 겁쟁이 놈들... 고정 시설 뒤에 숨어만 있는 거냐. ", "why": "static installations 는 고정 시설. '정적인 시설'은 오역"}
+{"id": 5334, "verdict": "replace", "sev": "minor", "ko": "이 순간부터, 너는 메크워리어 에즈라에게 예속되며, 수석 기술자 놀란의 아래에서 일하게 된다.", "why": "bound to(본즈맨으로 예속됨)가 '에즈라를 위해'로 바뀌어 예속 관계가 빠짐"}
+{"id": 5352, "verdict": "replace", "sev": "minor", "ko": "융합로 코어는 현재 가동하고 있지 않지만, 지금 회전을 올리고 있습니다.", "why": "they are spinning it up now 는 지금 회전을 올리는 중. '슬슬 회전시키려고 하는 것 같습니다'는 시점과 확실성이 다름"}
+{"id": 5376, "verdict": "replace", "sev": "minor", "ko": "갤럭시 커맨더, 저들이 방금 우리의 브로드소드 중 하나를 격추시켰습니다! 추락 지점이 육안으로 보입니다.", "why": "I have visual on 은 눈으로 확인했다는 뜻. '영상이 있습니다'는 오역"}
+{"id": 5380, "verdict": "replace", "sev": "minor", "ko": "갤럭시 커맨더... 그런 조치는 주민들 사이에 공황을 일으킬 수 있습니다.", "why": "원문에 없는 '갑자기 전면 통제를 시행하면'이 들어감(Such an action = 그런 조치)"}
+{"id": 5486, "verdict": "replace", "sev": "minor", "ko": "뒤로 물러나서 이 부표를 엄호해 줘. 교전이 일어나더라도, 내가 메크에서 내려 작업하는 동안에는 내 근처에 가까이 오는 녀석들이 없게 막아 주면 돼.", "why": "'일어나면, ... 시작하면'으로 조건이 겹쳐 뜻이 꼬임. screen 은 '감시'가 아니라 엄호"}
+{"id": 5494, "verdict": "replace", "sev": "minor", "ko": "준비하라 코발트, 다음은 우리 차례다!", "why": "on deck 은 다음 차례라는 뜻. '준비 완료'는 오역"}
+{"id": 5520, "verdict": "replace", "sev": "minor", "ko": "고스트 베어, 복수의 적 확인! 하늘에 적 기체도 확인되었고 야포도 가동 중이다!", "why": "artillery guns 는 야포인데 '포탑'(turret)으로 옮김"}
+{"summary": true, "read": 649, "flagged": 25}
